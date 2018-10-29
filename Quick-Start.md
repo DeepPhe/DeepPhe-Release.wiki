@@ -1,0 +1,140 @@
+
+# Quick Start for Cancer DeepPhe project, v0.2
+## Prerequisites
+
+You must have the following tools installed to build this project:
+
+- [Oracle Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [Maven 3.x](https://maven.apache.org/download.cgi)
+- [Neo4j 3.2.x](https://neo4j.com/) to view graph database output
+
+The following tools are recommended
+- [IntelliJ](https://www.jetbrains.com/idea/) IDE is suggested to run the pipeline
+- [Eclipse](https://eclipse.org/ide/) is another IDE that can be used to run the pipeline
+
+#### Note: You cannot run the DeepPhe pipeline and the Neo4j server at the same time.  
+To run a pipeline you must make sure that you **stop** the neo4j server.
+
+## Obtaining the code
+
+Please let us know if you download the code, even for a look, by posting to the [DeepPhe group]( https://groups.google.com/forum/#!forum/deepphe). Metrics on downloads and usage could help us with funding future enhancements.
+
+There are several methods that can be used to obtain the DeepPhe code from GitHub.
+The three most common are:
+1. Download using a browser a Zip file from [GitHub](https://github.com/DeepPhe/DeepPhe/)
+    1. [Download the Zip File](https://github.com/DeepPhe/DeepPhe/archive/master.zip)
+    2. Unzip the file
+2. Clone using [Git](https://git-scm.com/)
+    ````
+    git clone https://github.com/DeepPhe/DeepPhe.git
+    ````
+3. Checkout using [Subversion](https://subversion.apache.org/)
+    ````
+    svn co https://github.com/DeepPhe/DeepPhe.git
+    ````
+
+_Please drop us a note if you obtain the code, by posting to the [DeepPhe group]( https://groups.google.com/forum/#!forum/deepphe)_.  Metrics on downloads and usage could help us with funding future enhancements.
+
+## DeepPhe file structure
+
+The DeepPhe root directory contains four Maven modules:
+1. deepphe-ctakes-cancer
+    - Code and resources to extend [cTAKES](ctakes.apache.org)
+2. deepphe-distribution
+    - Code and resources to create a binary installation
+3. deepphe-fhir
+    - Code to create [FHIR](https://www.hl7.org/fhir/) output
+4. deepphe-uima
+    - Code and resources to perform Document and Phenotype summarization
+
+There is also a ``data/`` directory with subdirectories containing:
+1. ``data/sample/reports/patientX/``
+    - three example notes for a fictional patientX
+2. ``data/pipeline/``
+    - configuration files to run the pipelines
+3. ``data/sample/eval/patientX/``
+    - sample output for the fictional patientX
+
+## Running the DeepPhe software with Maven
+
+### Graphical User Interface (GUI)
+A GUI is launched using a [Maven Profile](http://maven.apache.org/guides/introduction/introduction-to-profiles.html).
+
+The profile is named 'startGui' and will start a [Piper File Submitter GUI](https://cwiki.apache.org/confluence/display/CTAKES/Piper+File+Submitter+GUI)
+with default settings to run notes for [patientX](#deepphe-file-structure) with the breast cancer ontology.
+These settings include:
+- Input Directory (with Notes/Reports) *
+- Output Directory (for Summary files) *
+- Ontology Name (for non-default specification)
+- Configuration Directory (for evaluation of results)
+
+Unless you are using a custom ontology, you only need to change the Input and Output directories.
+
+The GUI will allow you to load different pipelines, load and save custom pipeline parameters, and run pipelines.
+See [Piper File Submitter GUI](https://cwiki.apache.org/confluence/display/CTAKES/Piper+File+Submitter+GUI) for more information.
+
+The Profile can be also be run from the command line:
+````
+mvn compile -PstartGui
+````
+or using an IDE with Maven integration such as [IntelliJ](https://www.jetbrains.com/help/idea/maven.html#use_profiles_maven)
+
+## Running the DeepPhe software using a command line
+
+### Building the binary Installation
+
+1.  Build the a binary Installation
+     ````
+     mvn clean package -Dmaven.test.skip=true
+     ````
+     This will create a file named `deepphe-0.2.0-bin.zip` in the directory `deepphe-distribution/target`.
+
+2.  Copy this zip file to any directory and unzip it. Unzipping the file may take several minutes.
+ 
+    After unzipping, you will have a directory named `deepphe-0.2.0-bin` and within that directory another named
+`deepphe-0.2.0`.
+
+### Running the binary Installation
+
+1.  Open a command line.  
+2.  Change directory to `deepphe-0.2.0`
+3.  To run the Gui, execute:
+     ````
+     sh startNlpGui.sh
+     ````
+     
+## Output data in Neo4j
+
+After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
+
+Start Neo4J 3.2.x Server and point it to that neo4j db folder. Neo4j 3.2.x uses `NEO4J_HOME/data/databases` to store all the databases. 
+
+Here we create a symbolic link - change the version number if you are using a different 3.2.x version than 3.2.1.
+
+````
+ln -s /path_to/DeepPhe/output_graph /path_to/neoj4j-3.2.1/data/databases/deepphe.db
+````
+
+You will also need to edit the `conf/neo4j.conf` to point to this `deepphe.db`:
+
+````
+dbms.active_database=deepphe.db
+````
+
+Then start the Neo4j database server:
+````
+cd neo4j_home_directory
+./bin/neo4j start
+````
+
+Once the Neo4j server is running, you should be able to access the Neo4j browser at http://localhost:7474/ and explore the generated Neo4j database, execute Cypher queries and see results in tabular or graph form.
+
+#### Note: Existing files in the output_graph directory are overwritten when DeepPhe is run with the same Output Directory.
+Be sure to make a copy of an existing graph if you wish to keep it.
+#### Note: You cannot run the DeepPhe pipeline and the Neo4j server at the same time.  
+To run a pipeline you must make sure that you **stop** the neo4j server.
+#### Note: Because of Neo4j version differences, you must use a version of Neo4j in the 3.2.x family.  Any version of Neo4j outside the 3.2.x range will not work with DeepPhe version 0.2.0.
+
+## More Documentation
+* Visit the [Introductory page / README](https://github.com/DeepPhe/DeepPhe/blob/master/README.md)
+* Visit other pages on this Wiki using the links on the sidebar
