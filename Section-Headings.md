@@ -100,5 +100,6 @@ You can add the SectionWriter multiple times to see how the sections change as t
     //  Remove sections that should not be used by the rest of the pipeline.
     add SectionRemover
 
-    // Using SectionWriter after SectionRemover writes out the headers of the sections that will be annotated
+    // Using SectionWriter after SectionRemover writes out the headers of 
+    // the sections that will be annotated
     add org.healthnlp.deepphe.uima.cc.SectionWriter SubDirectory=SECTIONS_IMPORTANT
