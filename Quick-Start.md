@@ -45,13 +45,15 @@ The DeepPhe root directory contains these Maven modules:
 1. deepphe-data
     - A tool (PhenotypeEval) for evaluating system output
 1. deepphe-distribution
-    - Code and resources to create a binary installation
+    - Code and resources to create a binary installation of the DeepPhe system
 1. deepphe-fhir
-    - Code to create [FHIR](https://www.hl7.org/fhir/) output
+    - Code for Document and Phenotype summary internal representation
 1. deepphe-neo4j
+    - Code for [Neo4j 3.2.x](https://neo4j.com/) database input and output
 1. deepphe-uima
     - Code and resources to perform Document and Phenotype summarization
 1. deepphe-viz-neo4j
+    - Code to create a plugin for [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz)
 
 There is also a ``data/`` directory with subdirectories containing:
 1. ``data/sample/reports/patientX/``
@@ -96,6 +98,7 @@ or using an IDE with Maven integration such as [IntelliJ](https://www.jetbrains.
      mvn clean package -Dmaven.test.skip=true
      ````
      This will create a file named `deepphe-0.2.0-bin.zip` in the directory `deepphe-distribution/target`.
+     This will also create a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`.
 
 2.  Copy this zip file to any directory and unzip it. Unzipping the file may take several minutes.
  
@@ -113,15 +116,11 @@ or using an IDE with Maven integration such as [IntelliJ](https://www.jetbrains.
      
 ## Output data in Neo4j
 
+After building the DeepPhe system you have a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`.  This compressed file contains a directory named `plugins`.  The contents of the `plugins` directory must be copied to your Neo4j 3.2.x plugins directory.   Neo4j 3.2.x uses these libraries in `NEO4J_HOME/plugins` to interact with the customized DeepPhe system database.
+
 After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
 
-Start Neo4J 3.2.x Server and point it to that neo4j db folder. Neo4j 3.2.x uses `NEO4J_HOME/data/databases` to store all the databases. 
-
-Here we create a symbolic link - change the version number if you are using a different 3.2.x version than 3.2.1.
-
-````
-ln -s /path_to/DeepPhe/output_graph /path_to/neoj4j-3.2.1/data/databases/deepphe.db
-````
+Configure neo4j to use that neo4j database folder. Neo4j 3.2.x uses `NEO4J_HOME/data/databases` to store all the databases. 
 
 You will also need to edit the `conf/neo4j.conf` to point to this `deepphe.db`:
 
