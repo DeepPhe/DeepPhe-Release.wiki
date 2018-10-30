@@ -69,7 +69,7 @@ There is also a ``data/`` directory with subdirectories containing:
 
 ### Graphical User Interface (GUI)
 
-The system can be run by using a GUI from Apache cTAKES&#8482;, which was downloaded when you compiled DeepPhe.
+The system can be run by using a GUI from Apache cTAKES&#8482;, which is downloaded when you compile DeepPhe or start DeepPhe as described here.
 
 The GUI can be launched using a [Maven Profile](http://maven.apache.org/guides/introduction/introduction-to-profiles.html).
 
@@ -84,11 +84,22 @@ Unless you are using a custom ontology, you only need to change the Input and Ou
 The GUI will allow you to load different pipelines, load and save custom pipeline parameters, and run pipelines.
 See [Piper File Submitter GUI](https://cwiki.apache.org/confluence/display/CTAKES/Piper+File+Submitter+GUI) for more information.
 
-The Profile can be also be run from the command line:
+#### Starting the Gui
+The startGui Profile be run from the command line
 ````
 mvn compile -PstartGui
 ````
-or using an IDE with Maven integration such as [IntelliJ](https://www.jetbrains.com/help/idea/maven.html#use_profiles_maven)
+or using an IDE with Maven integration such as [IntelliJ](https://www.jetbrains.com/help/idea/maven.html#use_profiles_maven).  
+
+To run the Profile within IntelliJ
+1. show the [Maven Projects](https://www.jetbrains.com/help/idea/maven-projects-tool-window.html) tool window if it is hidden
+1. import the maven projects if IntelliJ did not automatically import them  
+(you can use Reimport Maven Projects 
+<img src="https://www.jetbrains.com/help/img/idea/2018.2/icons.actions.refresh.svg@2x.png" width="16" alt="Reimport Maven Projects icon"> within the [Maven Projects](https://www.jetbrains.com/help/idea/maven-projects-tool-window.html) tool window)
+1. still within the Maven Projects tool window, open the list of Profiles
+1. make sure runJcasGen is selected
+1. make sure startGui is selected
+1. under deepphe (root), open Lifecycle, and start "compile" (e.g. by double clicking)
 
 ## Running the DeepPhe software using a command line
 
