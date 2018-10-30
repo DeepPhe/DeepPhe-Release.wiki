@@ -41,7 +41,7 @@ _Please drop us a note if you obtain the code, by posting to the [DeepPhe group]
 
 The DeepPhe root directory contains these Maven modules:
 1. deepphe-ctakes-cancer
-    - Code and resources to extend [cTAKES](ctakes.apache.org)
+    - Code and resources to extend [Apache cTAKES&#8482;](ctakes.apache.org)
 1. deepphe-data
     - A tool (PhenotypeEval) for evaluating system output
 1. deepphe-distribution
@@ -68,10 +68,12 @@ There is also a ``data/`` directory with subdirectories containing:
 ## Running the DeepPhe software with Maven
 
 ### Graphical User Interface (GUI)
-A GUI is launched using a [Maven Profile](http://maven.apache.org/guides/introduction/introduction-to-profiles.html).
 
-The profile is named 'startGui' and will start a [Piper File Submitter GUI](https://cwiki.apache.org/confluence/display/CTAKES/Piper+File+Submitter+GUI)
-with default settings to run notes for [patientX](#deepphe-file-structure) with the breast cancer ontology.
+The system can be run by using a GUI from Apache cTAKES&#8482;, which was downloaded when you compiled DeepPhe.
+
+The GUI can be launched using a [Maven Profile](http://maven.apache.org/guides/introduction/introduction-to-profiles.html).
+
+The profile is named 'startGui' and will start with default settings to run notes for [patientX](#deepphe-file-structure) with the breast cancer ontology.
 These settings include:
 - Input Directory (with Notes/Reports) *
 - Output Directory (for Summary files) *
