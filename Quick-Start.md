@@ -75,8 +75,7 @@ with default settings to run notes for [patientX](#deepphe-file-structure) with 
 These settings include:
 - Input Directory (with Notes/Reports) *
 - Output Directory (for Summary files) *
-- Ontology Name (for non-default specification)
-- Configuration Directory (for evaluation of results)
+- Domain Name (valid values: Breast, Melanoma, Ovarian)
 
 Unless you are using a custom ontology, you only need to change the Input and Output directories.
 
