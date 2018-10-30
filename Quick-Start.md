@@ -21,16 +21,18 @@ Please let us know if you download the code, even for a look, by posting to the 
 
 There are several methods that can be used to obtain the DeepPhe code from GitHub.
 The three most common are:
-1. Download using a browser a Zip file from [GitHub](https://github.com/DeepPhe/DeepPhe/)
-    1. [Download the Zip File](https://github.com/DeepPhe/DeepPhe/archive/master.zip)
+1. Download a Zip file from GitHub using a browser 
+    1. [Download the Zip File](https://github.com/DeepPhe/DeepPhe-Release/archive/master.zip)
     2. Unzip the file
+
 2. Clone using [Git](https://git-scm.com/)
     ````
-    git clone https://github.com/DeepPhe/DeepPhe.git
+    git clone https://github.com/DeepPhe/DeepPhe-Release.git
     ````
+
 3. Checkout using [Subversion](https://subversion.apache.org/)
     ````
-    svn co https://github.com/DeepPhe/DeepPhe.git
+    svn co https://github.com/DeepPhe/DeepPhe-Release.git
     ````
 
 _Please drop us a note if you obtain the code, by posting to the [DeepPhe group]( https://groups.google.com/forum/#!forum/deepphe)_.  Metrics on downloads and usage could help us with funding future enhancements.
@@ -52,8 +54,10 @@ There is also a ``data/`` directory with subdirectories containing:
     - three example notes for a fictional patientX
 2. ``data/pipeline/``
     - configuration files to run the pipelines
-3. ``data/sample/eval/patientX/``
+3. ``data/output/patientX/``
     - sample output for the fictional patientX
+4. ``data/sample/eval/``
+    - sample gold standard annotations for the fictional patientX
 
 ## Running the DeepPhe software with Maven
 
@@ -136,5 +140,5 @@ To run a pipeline you must make sure that you **stop** the neo4j server.
 #### Note: Because of Neo4j version differences, you must use a version of Neo4j in the 3.2.x family.  Any version of Neo4j outside the 3.2.x range will not work with DeepPhe version 0.2.0.
 
 ## More Documentation
-* Visit the [Introductory page / README](https://github.com/DeepPhe/DeepPhe/blob/master/README.md)
+* Visit the [Introductory page / README](https://github.com/DeepPhe/DeepPhe-Release/blob/master/README.md)
 * Visit other pages on this Wiki using the links on the sidebar
