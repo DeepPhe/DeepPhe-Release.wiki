@@ -39,24 +39,28 @@ _Please drop us a note if you obtain the code, by posting to the [DeepPhe group]
 
 ## DeepPhe file structure
 
-The DeepPhe root directory contains four Maven modules:
+The DeepPhe root directory contains these Maven modules:
 1. deepphe-ctakes-cancer
     - Code and resources to extend [cTAKES](ctakes.apache.org)
-2. deepphe-distribution
+1. deepphe-data
+    - A tool (PhenotypeEval) for evaluating system output
+1. deepphe-distribution
     - Code and resources to create a binary installation
-3. deepphe-fhir
+1. deepphe-fhir
     - Code to create [FHIR](https://www.hl7.org/fhir/) output
-4. deepphe-uima
+1. deepphe-neo4j
+1. deepphe-uima
     - Code and resources to perform Document and Phenotype summarization
+1. deepphe-viz-neo4j
 
 There is also a ``data/`` directory with subdirectories containing:
 1. ``data/sample/reports/patientX/``
     - three example notes for a fictional patientX
-2. ``data/pipeline/``
+1. ``data/pipeline/``
     - configuration files to run the pipelines
-3. ``data/output/patientX/``
+1. ``data/output/patientX/``
     - sample output for the fictional patientX
-4. ``data/sample/eval/``
+1. ``data/sample/eval/``
     - sample gold standard annotations for the fictional patientX
 
 ## Running the DeepPhe software with Maven
