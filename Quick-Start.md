@@ -104,7 +104,7 @@ or using an IDE with Maven integration such as [IntelliJ](https://www.jetbrains.
 2.  Copy this zip file to any directory and unzip it. Unzipping the file may take several minutes.
  
     After unzipping, you will have a directory named `deepphe-0.2.0-bin` and within that directory another named
-`deepphe-0.2.0`.
+`deepphe-0.2.0`.  On some system configurations the parent directory `deepphe-0.2.0-bin` will not exist, only the directory `deepphe-0.2.0`.
 
 ### Running the binary Installation
 
