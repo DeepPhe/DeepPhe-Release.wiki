@@ -6,7 +6,7 @@ You must have the following tools installed to build this project:
 
 - [Oracle Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 - [Maven 3.x](https://maven.apache.org/download.cgi)
-- [Neo4j 3.2.x](https://neo4j.com/download-center/#releases) to view graph database output
+- [Neo4j 3.2.x Server](https://neo4j.com/download-center/#releases) to view graph database output
 
 The following tools are recommended
 - [IntelliJ](https://www.jetbrains.com/idea/) IDE is suggested to run the pipeline
