@@ -103,7 +103,9 @@ To run the Profile within IntelliJ
 
 ## Running the DeepPhe software using a command line
 
-### Building the binary Installation
+### Building the binary installation
+
+To more easily distribute the application to other machines that do not have the necessary developer environment, you can build a binary installation.
 
 1.  Build the a binary Installation
      ````
@@ -117,7 +119,7 @@ To run the Profile within IntelliJ
     After unzipping, you will have a directory named `deepphe-0.2.0-bin` and within that directory another named
 `deepphe-0.2.0`.  On some system configurations the parent directory `deepphe-0.2.0-bin` will not exist, only the directory `deepphe-0.2.0`.
 
-### Running the binary Installation
+### Running the binary installation
 
 1.  Open a command line.  
 2.  Change directory to `deepphe-0.2.0`
@@ -128,7 +130,7 @@ To run the Profile within IntelliJ
      
 ## View data with [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz)
 
-After [building the binary Installation](#building-the-binary-installation) you have a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`.  This compressed file contains a directory named `plugins`.  The contents of the `plugins` directory must be copied to your Neo4j 3.2.x plugins directory.   Neo4j 3.2.x uses these libraries in `NEO4J_HOME/plugins` to interact with the customized DeepPhe system database.
+After [building the binary installation](#building-the-binary-installation) you have a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`.  This compressed file contains a directory named `plugins`.  The contents of the `plugins` directory must be copied to your Neo4j 3.2.x plugins directory.   Neo4j 3.2.x uses these libraries in `NEO4J_HOME/plugins` to interact with the customized DeepPhe system database.
 
 After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
 
