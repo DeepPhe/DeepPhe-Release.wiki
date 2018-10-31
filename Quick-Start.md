@@ -112,7 +112,7 @@ To run the Profile within IntelliJ
      This will create a file named `deepphe-0.2.0-bin.zip` in the directory `deepphe-distribution/target`.
      This will also create a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`, a file that is not necessary for the core the DeepPhe system but is necessary for the DeepPhe-Viz data viewer.
 
-2.  Copy this zip file to any directory and unzip it. Unzipping the file may take several minutes.
+2.  Copy the `deepphe-0.2.0-bin.zip` zip file to any directory and unzip it. Unzipping the file may take several minutes.
  
     After unzipping, you will have a directory named `deepphe-0.2.0-bin` and within that directory another named
 `deepphe-0.2.0`.  On some system configurations the parent directory `deepphe-0.2.0-bin` will not exist, only the directory `deepphe-0.2.0`.
