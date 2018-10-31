@@ -110,7 +110,7 @@ To run the Profile within IntelliJ
      mvn clean package -Dmaven.test.skip=true
      ````
      This will create a file named `deepphe-0.2.0-bin.zip` in the directory `deepphe-distribution/target`.
-     This will also create a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`, a file that is not necessary for the core the DeepPhe system but is necessary for the DeepPhe-Viz data viewer.
+     This will also create a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`, a file that is not necessary for the core the DeepPhe system but is necessary to [view data with DeepPhe Viz](#view-data-with-deepphe-viz).
 
 2.  Copy the `deepphe-0.2.0-bin.zip` zip file to any directory and unzip it. Unzipping the file may take several minutes.
  
@@ -126,9 +126,9 @@ To run the Profile within IntelliJ
      sh startNlpGui.sh
      ````
      
-## Output data in Neo4j
+## View data with [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz)
 
-After building the DeepPhe system you have a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`.  This compressed file contains a directory named `plugins`.  The contents of the `plugins` directory must be copied to your Neo4j 3.2.x plugins directory.   Neo4j 3.2.x uses these libraries in `NEO4J_HOME/plugins` to interact with the customized DeepPhe system database.
+After [building the binary Installation](#building-the-binary-installation) you have a file named `deepphe-viz-0.2.0-plugin.zip` in the directory `deepphe-viz-neo4j/target`.  This compressed file contains a directory named `plugins`.  The contents of the `plugins` directory must be copied to your Neo4j 3.2.x plugins directory.   Neo4j 3.2.x uses these libraries in `NEO4J_HOME/plugins` to interact with the customized DeepPhe system database.
 
 After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
 
