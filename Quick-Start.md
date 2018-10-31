@@ -132,21 +132,8 @@ After [building the binary Installation](#building-the-binary-installation) you 
 
 After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
 
-Configure neo4j to use that neo4j database folder. Neo4j 3.2.x uses `NEO4J_HOME/data/databases` to store all the databases. 
+For information on installation and running the DeepPhe Viz tool, please visit [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz).
 
-You will also need to edit the `conf/neo4j.conf` to point to this `deepphe.db`:
-
-````
-dbms.active_database=deepphe.db
-````
-
-Then start the Neo4j database server:
-````
-cd neo4j_home_directory
-./bin/neo4j start
-````
-
-Once the Neo4j server is running, you should be able to access the Neo4j browser at http://localhost:7474/ and explore the generated Neo4j database, execute Cypher queries and see results in tabular or graph form.
 
 #### Note: Existing files in the output_graph directory are overwritten when DeepPhe is run with the same Output Directory.
 Be sure to make a copy of an existing graph if you wish to keep it.
