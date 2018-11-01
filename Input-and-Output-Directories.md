@@ -8,7 +8,7 @@ There are a variety of ways to run the DeepPhe pipeline. Below we describe how t
 The Piper File Submitter GUI can be launched from the command line or by using a maven profile.
 
 Note these parameters within the GUI 
-* Input Directory - point to the directory containing your files to be processed
+* Input Directory - point to a directory that contains one subdirectory per patient
 * Output Directory - point to the directory where output files and subdirectories will be created
 
 The GUI will start with default settings to run documents with the breast cancer ontology. This can be changed by selecting a different piper file within the GUI.
@@ -25,3 +25,8 @@ For example, you might use these parameters
     -o  
     "/Temp/DeepPhe-output/run001"  
     
+where <code>data/sample/reports/<code> contains a subdirectory for each patient to be processed.
+
+
+
+
