@@ -122,7 +122,7 @@ To more easily distribute the application to other machines that do not have the
 ### Running the binary installation
 
 1.  Open a command line.  
-2.  Change directory to `deepphe-0.2.0`
+2.  Change directory to the `bin` directory within `deepphe-0.2.0`
 3.  To run the Gui, execute:
      ````
      sh startNlpGui.sh
