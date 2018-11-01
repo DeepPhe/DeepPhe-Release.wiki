@@ -3,7 +3,7 @@
 Here are a few reasons you may wish to modify the Java code or the Drools rules
 * alter which sections of your documents are annotated (processed)  
      See the SectionRemover Java class  
-     Read about [Section Headings](https://github.com/DeepPhe/DeepPhe-Release/wiki/Section-Headings)  
+     Read about [Section Headings](Section-Headings)  
 * add to the list of body locations that should not be allowed to be the site of a Primary Tumor for the melanoma domain  
      See ExcludeFromPT within mela_metastasis.drl
 * add to the list of body locations that you consider close enough to be counted as a match by the [evaluation tool](Evaluating-System-Results)
