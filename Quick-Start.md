@@ -75,11 +75,11 @@ The GUI can be launched using a [Maven Profile](http://maven.apache.org/guides/i
 
 The profile is named 'startGui' and will start with default settings to run notes for [patientX](#deepphe-file-structure) with the breast cancer ontology.
 These settings include:
-- Input Directory (with Notes/Reports) *
+- Input Directory (with one subdirectory per patient, each subdirectory contains the patient's Notes/Reports) *
 - Output Directory (for Summary files) *
 - Domain Name (valid values: Breast, Melanoma, Ovarian)
 
-Unless you are using a custom ontology, you only need to change the Input and Output directories.
+Unless you are using a custom ontology, you only need to change the [Input and Output directories](Input-and-Output-Directories).
 
 The GUI will allow you to load different pipelines, load and save custom pipeline parameters, and run pipelines.
 See [Piper File Submitter GUI](https://cwiki.apache.org/confluence/display/CTAKES/Piper+File+Submitter+GUI) for more information.
