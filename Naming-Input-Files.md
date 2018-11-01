@@ -32,7 +32,7 @@ For example, you might names your files like this
   
 &nbsp;&nbsp;&nbsp;&nbsp; patient001234.2019.12.01_0001_rev.01.NOTE.txt  
 
-If the directory you plan to use for input to DeepPhe is `/tmp/data`, you would create these two subdirectories, you might name them as follows
+If the directory you plan to use for input to DeepPhe for those files is `/tmp/data`, you would need to create two subdirectories; you might name them as follows
   
 &nbsp;&nbsp;&nbsp;&nbsp; /tmp/data/PT123456/  
 &nbsp;&nbsp;&nbsp;&nbsp; /tmp/data/PT001234/
