@@ -134,7 +134,7 @@ After [building the binary installation](#building-the-binary-installation) you 
 
 After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
 
-For information on installation and running the DeepPhe Viz tool, please visit [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz).
+For information on installing and running the DeepPhe Viz tool, please visit [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz).
 
 
 #### Note: Existing files in the output_graph directory are overwritten when DeepPhe is run with the same Output Directory.
