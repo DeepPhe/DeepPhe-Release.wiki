@@ -27,6 +27,9 @@ For example, you might use these parameters
     
 where <code>data/sample/reports/</code> contains a subdirectory for each patient to be processed.
 
+### Related pages
+
+See [Naming Input Files](Naming-Input-Files).
 
 
 
