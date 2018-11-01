@@ -17,6 +17,11 @@ For Pathology Reports, use one of these
 For Radiology Reports, use one of these
 * RAD
 
+#### Grouping your files by patient
+
+For each patient, create a subdirectory.
+For each subdirectory, put all reports and notes that are to be processed for that patient into the same subdirectory.
+
 #### Example
 For example, you might names your files like this
 
@@ -26,6 +31,15 @@ For example, you might names your files like this
 &nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.12.03_0001_rev.01_DS.txt  
   
 &nbsp;&nbsp;&nbsp;&nbsp; patient001234.2019.12.01_0001_rev.01.NOTE.txt  
+
+If the directory you plan to use for input to DeepPhe is `/tmp/data`, you would create these two subdirectories, you might name them as follows
+  
+&nbsp;&nbsp;&nbsp;&nbsp; /tmp/data/PT123456/  
+&nbsp;&nbsp;&nbsp;&nbsp; /tmp/data/PT001234/
+
+The first would contain the 4 files for patient123456
+
+The second would contain the single file for patient001234
 
 ### Explanation of the origin of the abbreviations used
 - PGN - Progress Note
