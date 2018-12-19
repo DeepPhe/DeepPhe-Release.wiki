@@ -18,7 +18,7 @@ If you make changes to the system configuration, if you customize the system cod
 
 #### Previous Evaluations
 The pipeline was developed using separate training and development sets from 8 corpora.  The corpora included notes from 4 sites and 3 cancer types.  There was also variation in note types and counts per patient in the corpora.  Results of system evaluations are pending publication.
-![Note Types](../../images/wiki/Notes.jpg)![Patient Representation](../../images/wiki/Patients.jpg)
+![Note Types](https://github.com/DeepPhe/DeepPhe-Release/blob/master/images/wiki/Notes.jpg)![Patient Representation](https://github.com/DeepPhe/DeepPhe-Release/blob/master/images/wiki/Patients.jpg)
 
 ### More documentation
 1. Visit the [DeepPhe-Viz](https://github.com/DeepPhe/DeepPhe-Viz) project.
