@@ -127,6 +127,7 @@ To more easily distribute the application to other machines that do not have the
      ````
      sh startNlpGui.sh
      ````
+#### Note: The DeepPhe GUI can only run the pipeline once.  To run the DeepPhe pipeline a second time you must restart the GUI.
      
 ## View data with [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz)
 
@@ -135,7 +136,6 @@ After [building the binary installation](#building-the-binary-installation) you 
 After running the pipeline you have a `deepphe.db` folder generated in a folder named `output_graph`.
 
 For information on installing and running the DeepPhe Viz tool, please visit [DeepPhe Viz](https://github.com/DeepPhe/DeepPhe-Viz).
-
 
 #### Note: Existing files in the output_graph directory are overwritten when DeepPhe is run with the same Output Directory.
 Be sure to make a copy of an existing graph if you wish to keep it.
