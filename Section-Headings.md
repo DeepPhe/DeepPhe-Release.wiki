@@ -13,11 +13,11 @@ Note that by default the sections headings in the list are case sensitive.
 
 You can modify the existing file or you can create a copy and modify that copy.
 
-To make the system use a modified copy, update the file ``DeepPhe.document.piper`` so that this line
+To make the system use a modified copy, update the file ``data/pipeline/DeepPhe.document.piper`` so that this line
 
     add Sectionizer
 
-looks like the following line, with ``OUR.sections.txt`` replaced with your filename
+looks like the following line, with ``OUR.sections.txt`` replaced with your filename (and directory).
 
     # Use customized list of section headers
     add Sectionizer sections_file=/org/apache/ctakes/cancer/sections/OUR.sections.txt
@@ -103,3 +103,4 @@ You can add the SectionWriter multiple times to see how the sections change as t
     // Using SectionWriter after SectionRemover writes out the headers of 
     // the sections that will be annotated
     add org.healthnlp.deepphe.uima.cc.SectionWriter SubDirectory=SECTIONS_IMPORTANT
+

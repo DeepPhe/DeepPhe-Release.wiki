@@ -1,25 +1,24 @@
 
-## Telling the System which Directories to Use
+## Running DeepPhe
 
 There are a variety of ways to run the DeepPhe pipeline. Below we describe how to tell the system where to find the input and where to place output.
 
-### Using the included GUI
+### Using a GUI
 
-The Piper File Submitter GUI can be launched from the command line or by using a maven profile.
+The [Piper File Submitter GUI](https://cwiki.apache.org/confluence/display/CTAKES/Piper+File+Submitter+GUI) can be launched from the command line or by using a maven profile.
 
 Note these parameters within the GUI 
-* Input Directory - point to a directory that contains one subdirectory per patient, containing all of the notes/reports for that patient
+* Input Directory - point to the directory containing your files to be processed
 * Output Directory - point to the directory where output files and subdirectories will be created
 
-The GUI will start with default settings to run documents with the breast cancer ontology. This can be changed by selecting a different piper file within the GUI.
 
-### Using PiperFileRunner
+### Using a Command Line Tool
 If you start DeepPhe by using the [PiperFileRunner](https://cwiki.apache.org/confluence/display/CTAKES/Piper+Files) from cTAKES, the arguments to the **-i** and **-o** parameters are used for Input Directory and Output Directory.
 
 For example, you might use these parameters
 
     -p  
-    data/pipeline/DeepPhe.breast.piper  
+    data/pipeline/DeepPhe.piper  
     -i  
     data/sample/reports/  
     -o  
