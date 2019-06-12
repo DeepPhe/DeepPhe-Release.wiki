@@ -1,3 +1,4 @@
+DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
 
 ### DeepPhe input file names
 
@@ -46,4 +47,3 @@ breast_cancer_corpus/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient02/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hospitalA_visit4_NOTE.txt<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; procedureXX_DS.txt<br>
-
