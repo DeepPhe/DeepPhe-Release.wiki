@@ -14,6 +14,8 @@ The subdirectory names can be changed by modifying the piper file used to run th
 Found by default under the output_graph subdirectory
 The neo4j database is used by [DeepPhe-Viz](https://github.com/DeepPhe/DeepPhe-Viz)
 
+Browsing the neo4j database is described in [Quick Start](https://github.com/DeepPhe/DeepPhe/wiki/Quick-Start#output-data-in-neo4j)
+
 ### Bar-delimited files
 Found by default under the CI_EVAL subdirectory
 
