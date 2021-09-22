@@ -6,7 +6,6 @@ Open the Pages section (above) to view all pages by title.
 2\.  **[Run](Quick-Start)** the DeepPhe system  
 3\.  **[Inspect](DeepPhe-Output)** the output files  
 4\.  **[View](../../DeepPhe-Viz/blob/master/README.md)** results: DeepPhe-Viz    
-**[Version 3 Updates](Changes,-Version-3)**
 
 **[Advanced Topics](Advanced-Topics)**  
 **[Licensing](../blob/master/README.md#licensing)**  
