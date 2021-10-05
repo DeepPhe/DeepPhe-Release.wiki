@@ -27,6 +27,7 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Pipeline Details**](NotYet)   
 
 **[Licensing](../blob/master/README.md#licensing)**  
+[**Funding**](Funding)   
 **[Contact / Help](Contact---Help)**
 
 
