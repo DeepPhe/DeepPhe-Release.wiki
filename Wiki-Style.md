@@ -1,9 +1,9 @@
 ## Documentation convention / style.
 
-Workflows:
--  General action and information.
--  **Software Action**, **<span style="color:gray">Button</span>** or **<span style="color:gray">GUI Label</span>**.
--  *directory/path/*, *file/path* or *code.package*.
+Workflows:   
+&nbsp;&nbsp; General action and information.   
+&nbsp;&nbsp; **Software Action**, **<span style="color:gray">Button</span>** or **<span style="color:gray">GUI Label</span>**.   
+&nbsp;&nbsp; *directory/path/*, *file/path* or *code.package*.
 
 Command lines:
 
@@ -17,7 +17,6 @@ File contents:
 <B>command</B> option <I>parameter_value</I><BR>
 parameter_name=<I>parameter_value</I>
 </code>
-
 
 Code snippets:
 
