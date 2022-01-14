@@ -29,10 +29,65 @@ Those familiar with databases can monitor this window for debug messages written
 
 ## Starting the DeepPhe GUI
 
+Now that the database is running, we are ready to start the DeepPhe GUI.  We start the DeepPhe GUI by clicking on the DeepPhe GUI icon in the DeepPhe directory inside the DeepPhe installation folder.
+
+Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe subdirectory:
+
+<img width="416" alt="DeepPhe" src="https://user-images.githubusercontent.com/11561825/149573817-c89a337e-43be-4a00-b095-6c369e760a1e.png">
+
+
+Then click the DeepPheGUI executable:
+
+<img width="416" alt="DeepPhe-gui" src="https://user-images.githubusercontent.com/11561825/149573823-10cf02a7-8bda-4d21-8c19-9c8adcf4f595.png">
+
 ## Configuring the DeepPhe GUI 
+
+Welcome to the DeepPhe GUI
+
+<img width="500" alt="gui1" src="https://user-images.githubusercontent.com/11561825/149574938-a6091cad-ed67-4500-9152-1b2c6901fce2.png">
+
+Before we run, we first need to configure the GUI to process the example patient reports.  Set the parameters as follows:
+
+* InputDirectory: /Users/yourHomeDirectory/DeepPheDocs
+* OutputDirectory: /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
+* CancerEvalFile (v4.0.2) or RunName (later versions): DeepPheTutorial
+* StartNeo4j: (leave blank)
+* StopNeo4j: (leave blank)
+* Neo4jUri: bolt://127.0.0.1:7687
+* Neo4jUser: neo4j
+* Neo4jPass: neo4jpass
+
+On my system, the parameters are set as follows:
+
+<img width="500" alt="gui1" src="https://user-images.githubusercontent.com/11561825/149579824-08630c0b-b568-4399-8007-45eda5518ccf.png">
 
 ## Process Patient Reports
 
+We are all set and ready to run.  To run DeepPhe, click the green button at the top of the screen that looks like a person on a run.
+
+DeepPhe will run and display a "COMPLETE" message when it's finished.
+
+![deepphe-run-complete](https://user-images.githubusercontent.com/11561825/149580580-c381ca7e-375c-49ba-b732-8cd8b9d91d44.png)
+
+Depending on the version of DeepPhe you are running, DeepPhe will either close automatically or ask you to press a button to close DeepPhe.  If the DeepPhe software didn't close automatically, you can close it now.
+
 ## View Results in the DeepPhe Visualizer
+
+With the patient reports processed by DeepPhe, we can now view the results written to the database in the DeepPhe Visualizer.
+
+Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe-Viz subdirectory:
+
+<img width="419" alt="viz-folder" src="https://user-images.githubusercontent.com/11561825/149582467-50c54b1e-2011-42ca-a820-c5fae07f3792.png">
+
+<img width="419" alt="viz-click" src="https://user-images.githubusercontent.com/11561825/149582466-2312e37c-b14b-454e-a5fb-8380f449608f.png">
+
+
+Then click the start-viz.command script:
+
+<img width="682" alt="viz-start" src="https://user-images.githubusercontent.com/11561825/149582465-8303d530-4dd1-4edf-8031-b9fad15629ca.png">
+
+This script will start Node.js, install some required packages, and then open the DeepPhe Visualizer in a browser window.
+
+![viz](https://user-images.githubusercontent.com/11561825/149582464-a409a003-b318-4845-a7bc-8e1edb30bfde.png)
 
 
