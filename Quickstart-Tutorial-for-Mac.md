@@ -15,17 +15,13 @@ The first thing we will need to do is start the DeepPhe database so the DeepPhe 
 
 DeepPhe uses a Neo4j Database to store results.  To start the DeepPhe database, go to your DeepPhe installation directory ("DeepPhe" in your Applications folder by default), and click the start-neo4j.command.  
 
-<img width="414" alt="neo4j" src="https://user-images.githubusercontent.com/11561825/149572900-59f240d7-4154-4c32-92f1-c76616737269.png">
+<img width="572" alt="neo4j-folder" src="https://user-images.githubusercontent.com/11561825/149572900-59f240d7-4154-4c32-92f1-c76616737269.png">
 
+Once the DeepPhe Database is running you will see a terminal that looks as follows.
 
-Once the DeepPhe Database is running you will see a terminal that looks as follows:
+<img width="572" alt="run-neo4j" src="https://user-images.githubusercontent.com/11561825/149585008-1ded76f5-2cf2-4605-9bc9-9910a8d842fb.png">
 
-
-<img width="682" alt="neo4j-run" src="https://user-images.githubusercontent.com/11561825/149572904-78a2605b-6840-4e27-bf43-5cb81c6b9ca3.png">
-
-  
 Those familiar with databases can monitor this window for debug messages written by DeepPhe.  Most users can happily ignore this window, but it *must* remain open while using DeepPhe or the DeepPhe-Visualizer.
-
 
 ## Starting the DeepPhe GUI
 
@@ -33,18 +29,17 @@ Now that the database is running, we are ready to start the DeepPhe GUI.  We sta
 
 Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe subdirectory:
 
-<img width="416" alt="DeepPhe" src="https://user-images.githubusercontent.com/11561825/149573817-c89a337e-43be-4a00-b095-6c369e760a1e.png">
-
+<img width="572" alt="deepphe-folder" src="https://user-images.githubusercontent.com/11561825/149573817-c89a337e-43be-4a00-b095-6c369e760a1e.png">
 
 Then click the DeepPheGUI executable:
 
-<img width="416" alt="DeepPhe-gui" src="https://user-images.githubusercontent.com/11561825/149573823-10cf02a7-8bda-4d21-8c19-9c8adcf4f595.png">
+<img width="572" alt="deepphe-gui" src="https://user-images.githubusercontent.com/11561825/149573823-10cf02a7-8bda-4d21-8c19-9c8adcf4f595.png">
 
 ## Configuring the DeepPhe GUI 
 
 Welcome to the DeepPhe GUI
 
-<img width="500" alt="gui1" src="https://user-images.githubusercontent.com/11561825/149574938-a6091cad-ed67-4500-9152-1b2c6901fce2.png">
+<img width="572" alt="gui-blank" src="https://user-images.githubusercontent.com/11561825/149585474-5be9f1de-46f1-49c4-91b7-366433f76b37.png">
 
 Before we run, we first need to configure the GUI to process the example patient reports.  Set the parameters as follows:
 
@@ -59,7 +54,7 @@ Before we run, we first need to configure the GUI to process the example patient
 
 On my system, the parameters are set as follows:
 
-<img width="500" alt="gui1" src="https://user-images.githubusercontent.com/11561825/149579824-08630c0b-b568-4399-8007-45eda5518ccf.png">
+<img width="572" alt="params" src="https://user-images.githubusercontent.com/11561825/149579824-08630c0b-b568-4399-8007-45eda5518ccf.png">
 
 ## Process Patient Reports
 
@@ -77,16 +72,17 @@ With the patient reports processed by DeepPhe, we can now view the results writt
 
 Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe-Viz subdirectory:
 
-<img width="419" alt="viz-folder" src="https://user-images.githubusercontent.com/11561825/149582467-50c54b1e-2011-42ca-a820-c5fae07f3792.png">
-
-<img width="419" alt="viz-click" src="https://user-images.githubusercontent.com/11561825/149582466-2312e37c-b14b-454e-a5fb-8380f449608f.png">
-
+<img width="572" alt="viz-folder" src="https://user-images.githubusercontent.com/11561825/149582467-50c54b1e-2011-42ca-a820-c5fae07f3792.png">
 
 Then click the start-viz.command script:
 
-<img width="682" alt="viz-start" src="https://user-images.githubusercontent.com/11561825/149582465-8303d530-4dd1-4edf-8031-b9fad15629ca.png">
+<img width="572" alt="viz-click" src="https://user-images.githubusercontent.com/11561825/149582466-2312e37c-b14b-454e-a5fb-8380f449608f.png">
 
-This script will start Node.js, install some required packages, and then open the DeepPhe Visualizer in a browser window.
+This script will start Node.js, install some required packages...
+
+<img width="572" alt="run-neo4j-term" src="https://user-images.githubusercontent.com/11561825/149586021-e72fbc0b-b2f6-4129-9b2b-639db04d88a1.png">
+
+The DeepPhe Visualizer will automatically open in a browser window.
 
 ![viz](https://user-images.githubusercontent.com/11561825/149582464-a409a003-b318-4845-a7bc-8e1edb30bfde.png)
 
