@@ -90,4 +90,7 @@ This script will start Node.js, install some required packages, and then open th
 
 ![viz](https://user-images.githubusercontent.com/11561825/149582464-a409a003-b318-4845-a7bc-8e1edb30bfde.png)
 
+## View Text File Output
+
+Coming soon.
 
