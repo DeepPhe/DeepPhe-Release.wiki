@@ -8,7 +8,7 @@ Open the Pages section (above) to view all pages by title.
 
 **[Installation](NotYet)**  
 &nbsp;&nbsp; [**Windows**](NotYet)  
-&nbsp;&nbsp; [**Mac\/Linux**](https://github.com/DeepPhe/DeepPhe-Release/wiki/Mac-Installation-Instructions)
+&nbsp;&nbsp; [**Mac\/Linux**](Mac-Installation-Instructions)
 
 **[Quick Start](NotYet)**  
 1\. **[Prepare](Naming-Input-Files)** your documents.   
