@@ -11,9 +11,11 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 2. Run the installer and follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe, and a location to store the included example patient reports.
 
-<img width="612" alt="location" src="https://user-images.githubusercontent.com/11561825/149569302-8257f4b5-29ec-4154-9e37-a438cd53c360.png">
+<img width="500" alt="install-location" src="https://user-images.githubusercontent.com/11561825/149586688-b06ecec6-5150-4566-9a6b-4d7285867483.png">
 
-<img width="612" alt="docs" src="https://user-images.githubusercontent.com/11561825/149569354-7616184f-101d-475c-ba9c-e0fb1983133c.png">
+<img width="500" alt="doc-location" src="https://user-images.githubusercontent.com/11561825/149586687-d7a4831e-e67b-4cd0-a271-4682dd9a521e.png">
+
+
 
 # Verify Your installation
 
