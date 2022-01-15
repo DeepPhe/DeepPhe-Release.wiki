@@ -80,7 +80,7 @@ Then click the start-viz.command script:
 
 This script will start Node.js, install some required packages...
 
-<img width="572" alt="run-neo4j-term" src="https://user-images.githubusercontent.com/11561825/149586021-e72fbc0b-b2f6-4129-9b2b-639db04d88a1.png">
+<img width="571" alt="viz-start-term" src="https://user-images.githubusercontent.com/11561825/149602766-89d31b0b-2415-4eeb-a590-b897317ecf0f.png">
 
 The DeepPhe Visualizer will automatically open in a browser window.
 
