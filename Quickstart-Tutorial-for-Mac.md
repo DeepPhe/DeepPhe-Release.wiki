@@ -45,13 +45,13 @@ Welcome to the DeepPhe GUI
 
 Before we run, we first need to configure the GUI to process the example patient reports.  Set the parameters as follows:
 
-* InputDirectory: /Users/yourHomeDirectory/DeepPheDocs
-* OutputDirectory: /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
-* StartNeo4j: (leave blank)
-* StopNeo4j: (leave blank)
-* Neo4jUri: bolt://127.0.0.1:7687
-* Neo4jUser: neo4j
-* Neo4jPass: neo4jpass
+* <code>InputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocs
+* <code>OutputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
+* <code>StartNeo4j:</code> (leave blank)
+* <code>StopNeo4j:</code> (leave blank)
+* <code>Neo4jUri:</code> bolt://127.0.0.1:7687
+* <code>Neo4jUser:</code> neo4j
+* <code>Neo4jPass:</code> neo4jpass
 
 On my system, the parameters are set as follows:
 
