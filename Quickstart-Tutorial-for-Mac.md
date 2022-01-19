@@ -47,7 +47,6 @@ Before we run, we first need to configure the GUI to process the example patient
 
 * InputDirectory: /Users/yourHomeDirectory/DeepPheDocs
 * OutputDirectory: /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
-* CancerEvalFile (v4.0.2) or RunName (later versions): DeepPheTutorial
 * StartNeo4j: (leave blank)
 * StopNeo4j: (leave blank)
 * Neo4jUri: bolt://127.0.0.1:7687
