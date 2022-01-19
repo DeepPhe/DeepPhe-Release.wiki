@@ -15,6 +15,8 @@ The first thing we will need to do is start the DeepPhe database so the DeepPhe 
 
 DeepPhe uses a Neo4j Database to store results.  To start the DeepPhe database, go to your DeepPhe installation directory ("DeepPhe" in your Applications folder by default), and click the start-neo4j.command.  
 
+*Note: Wherever you put your DeepPhe folder, "java" will ask to access those files. Press "OK" to allow this to continue with the tutorial. 
+
 <img width="572" alt="neo4j-folder" src="https://user-images.githubusercontent.com/11561825/149572900-59f240d7-4154-4c32-92f1-c76616737269.png">
 
 Once the DeepPhe Database is running you will see a terminal that looks as follows.
