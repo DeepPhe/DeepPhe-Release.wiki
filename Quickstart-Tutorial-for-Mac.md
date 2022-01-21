@@ -17,7 +17,7 @@ DeepPhe uses a Neo4j Database to store results.  To start the DeepPhe database, 
 
 *Note: Wherever you put your DeepPhe folder, "java" will ask to access those files. Press "OK" to allow this to continue with the tutorial. 
 
-<img width="572" alt="neo4j-folder" src="https://user-images.githubusercontent.com/11561825/149572900-59f240d7-4154-4c32-92f1-c76616737269.png">
+<img width="572" alt="neo4j-folder" src="https://user-images.githubusercontent.com/11561825/150598973-5a1b7174-a0fe-44da-bbb4-a8df3ce63360.png">
 
 Once the DeepPhe Database is running you will see a terminal that looks as follows.
 
@@ -31,11 +31,11 @@ Now that the database is running, we are ready to start the DeepPhe GUI.  We sta
 
 Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe subdirectory:
 
-<img width="572" alt="deepphe-folder" src="https://user-images.githubusercontent.com/11561825/149573817-c89a337e-43be-4a00-b095-6c369e760a1e.png">
+<img width="572" alt="deepphe-folder" src="https://user-images.githubusercontent.com/11561825/150599377-36e24e95-8e19-4c90-bd1c-71883355257f.png">
 
 Then click the DeepPheGUI executable:
 
-<img width="572" alt="deepphe-gui" src="https://user-images.githubusercontent.com/11561825/149573823-10cf02a7-8bda-4d21-8c19-9c8adcf4f595.png">
+<img width="572" alt="deepphe-gui" src="https://user-images.githubusercontent.com/11561825/150599376-4461a76c-3d4b-4505-ba04-d85d0a73b2ab.png">
 
 ## Configuring the DeepPhe GUI 
 
