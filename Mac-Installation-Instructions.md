@@ -9,7 +9,7 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 # Required: Run the DeepPhe Installer
 
-1. Download the DeepPhe Installer from this URL: [DeepPhe_mac_4.0.2.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/refs%2Fheads%2Fmain/DeepPhe_mac_4.0.2.dmg)
+1. Download the DeepPhe Installer from this URL: [DeepPhe.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe.dmg)
 
 2. Run the installer and follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe, and a location to store the included example patient reports.
 
