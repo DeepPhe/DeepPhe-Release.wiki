@@ -2,7 +2,9 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 1. Install Homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-1. Install Node.js: `brew install node`
+2. Install Node.js: `brew install node`
+
+*Note: If you see an error message in your terminal similar to "npm: command not found". You should install npm
 
 
 # Required: Run the DeepPhe Installer
