@@ -73,11 +73,11 @@ With the patient reports processed by DeepPhe, we can now view the results writt
 
 Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe-Viz subdirectory:
 
-<img width="572" alt="viz-folder" src="https://user-images.githubusercontent.com/11561825/149582467-50c54b1e-2011-42ca-a820-c5fae07f3792.png">
+<img width="572" alt="viz-folder" src="https://user-images.githubusercontent.com/11561825/150599898-86695061-a1bf-4a24-8479-c1787936e1dc.png">
 
 Then click the start-viz.command script:
 
-<img width="572" alt="viz-click" src="https://user-images.githubusercontent.com/11561825/149582466-2312e37c-b14b-454e-a5fb-8380f449608f.png">
+<img width="572" alt="viz-click" src="https://user-images.githubusercontent.com/11561825/150599902-a04e202f-4ffb-4965-b0f3-800410b9495e.png">
 
 This script will start Node.js, install some required packages...
 
