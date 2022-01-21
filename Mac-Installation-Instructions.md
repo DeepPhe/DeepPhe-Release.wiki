@@ -4,7 +4,7 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 2. Install Node.js: `brew install node`
 
-*Note: If you see an error message in your terminal similar to "npm: command not found". You should verify node installation. 
+*Note: If, when attempting to start the Viz Tool, you see an error message in your terminal similar to <code>npm: command not found</code> You may not have Node.js installed. 
 
 
 # Required: Run the DeepPhe Installer
