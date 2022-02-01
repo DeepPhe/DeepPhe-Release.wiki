@@ -7,7 +7,7 @@ Open the Pages section (above) to view all pages by title.
 [**System Requirements**](NotYet)   
 
 **[Installation](NotYet)**  
-&nbsp;&nbsp; [**Windows**](NotYet)  
+&nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
 &nbsp;&nbsp; [**Mac\/Linux**](Mac-Installation-Instructions)
 
 **[Tutorials](NotYet)**
