@@ -6,11 +6,11 @@ Open the Pages section (above) to view all pages by title.
 
 [**System Requirements**](NotYet)   
 
-**[Installation]**  
+**Installation**  
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
 &nbsp;&nbsp; [**Mac\/Linux**](Mac-Installation-Instructions)
 
-**[Tutorials](NotYet)**
+**Tutorials**
 
 1\. **[Windows Quickstart Tutorial](Quickstart-Tutorial-For-Windows)**.
 
