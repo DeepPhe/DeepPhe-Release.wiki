@@ -30,8 +30,8 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Filename Conventions**](Naming-Input-Files)   
 &nbsp;&nbsp; [**Section Types**](NotYet)   
 &nbsp;&nbsp; [**Optional Output Types**](NotYet)   
-&nbsp;&nbsp; [**Pipeline Details**](NotYet)
-$nbsp;&nbsp; [**Example File Data Specifics**](https://github.com/DeepPhe/DeepPhe-Release/wiki/Example-File-Data-Specifics)
+&nbsp;&nbsp; [**Pipeline Details**](NotYet)\
+&nbsp;&nbsp; [**Example File Data Specifics**](Example-File-Data-Specifics)
 
 **[Licensing](../blob/master/README.md#licensing)**  
 [**Funding**](Funding)   
