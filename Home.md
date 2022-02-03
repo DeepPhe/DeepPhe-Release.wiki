@@ -10,6 +10,6 @@ If you are ready to move on, you can start looking into the [Mac Installation](h
 Once you have the correct installation installed you should be ready to try some example files. We have a step-by-step guides you can follow to help you through the process. [Mac Quickstart Tutorial](https://github.com/DeepPhe/DeepPhe-Release/wiki/Quickstart-Tutorial-For-Mac) or [Windows Quickstart Tutorial](https://github.com/DeepPhe/DeepPhe-Release/wiki/Quickstart-Tutorial-For-Windows).
 
 ## Beyond the basics
-If you are looking for more detailed information beyond installation and a Quickstart tutorial, you can take a look through the links available on the right side of the screen.
+If you are looking for more detailed information beyond installation or a quickstart tutorial, you can take a look through the links available on the right side of the screen.
 
 
