@@ -13,7 +13,7 @@ Open the Pages section (above) to view all pages by title.
 
 **Tutorials**\
 &nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
-&nbsp;&nbsp; [**Mac\/Quickstart Tutorial**](Quickstart-Tutorial-For-Mac)
+&nbsp;&nbsp; [**Mac\/Quickstart Tutorial**](Quickstart-Tutorial-for-Mac%5CLinux)
 
 
 **Using DeepPhe-XN With Your Own Files**  
