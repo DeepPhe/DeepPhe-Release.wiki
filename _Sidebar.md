@@ -10,12 +10,13 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
 &nbsp;&nbsp; [**Mac\/Linux**](Mac-Installation-Instructions)
 
+
 **Tutorials**\
 **[Windows Quickstart Tutorial](Quickstart-Tutorial-For-Windows)**\
 **[Mac Quickstart Tutorial](Quickstart-Tutorial-For-Mac)**
 
 
-**Using your own files**  
+**Using Your Own Files**  
 1\. **[Prepare](Naming-Input-Files)** your documents.   
 2\. **[Start](NotYet)** the DeepPhe-CR system.   
 3\. **[Submit](NotYet)** your documents.   
