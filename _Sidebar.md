@@ -23,7 +23,7 @@ Open the Pages section (above) to view all pages by title.
 5\. **[View](../../DeepPhe-Viz/blob/master/README.md)** results: DeepPhe-Viz (*optional*).    
 
 
-**[General Information](NotYet)**   
+**General Information**   
 
 **[Advanced Topics](Advanced-Topics)**  
 &nbsp;&nbsp; [**Filename Conventions**](Naming-Input-Files)   
