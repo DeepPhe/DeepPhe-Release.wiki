@@ -15,7 +15,7 @@ Open the Pages section (above) to view all pages by title.
 **[Mac Quickstart Tutorial](Quickstart-Tutorial-For-Mac)**
 
 
-**Quick Start**  
+**Using your own files**  
 1\. **[Prepare](Naming-Input-Files)** your documents.   
 2\. **[Start](NotYet)** the DeepPhe-CR system.   
 3\. **[Submit](NotYet)** your documents.   
