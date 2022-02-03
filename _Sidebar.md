@@ -18,7 +18,7 @@ Open the Pages section (above) to view all pages by title.
 
 **Using Your Own Files**  
 1\. **[Prepare](Naming-Input-Files)** your documents.   
-2\. **[Start](NotYet)** the DeepPhe-CR system.   
+2\. **[Start](NotYet)** the DeepPhe-XN system.   
 3\. **[Submit](NotYet)** your documents.   
 4\. **[Inspect](DeepPhe-Output)** the output (*optional*).   
 5\. **[View](../../DeepPhe-Viz/blob/master/README.md)** results: DeepPhe-Viz (*optional*).    
