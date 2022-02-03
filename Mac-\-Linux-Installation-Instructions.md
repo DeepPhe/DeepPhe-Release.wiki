@@ -11,13 +11,14 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 1. Download the DeepPhe Installer from this URL: [DeepPhe.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe.dmg)
 
-2. Run the installer and follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe, and a location to store the included example patient reports.
+2. Run the installer and follow the on screen prompts. You will be prompted to choose an installation directory for DeepPhe.
+
+3. <code>DeepPheDocs</code> is a folder that will contain an input folder and an output folder. <code>DeepPheDocs</code> will be automatically placed on your desktop for ease of access, you can change the destination of this folder to a different location after installation if you wish.
 
 *Note: System might complain about installation due to the fact that Mac cannot search through the file for malware. Follow the instructions provided in the message to open DeepPhe anyways.
 
 <img width="500" alt="install-location" src="https://user-images.githubusercontent.com/11561825/149586688-b06ecec6-5150-4566-9a6b-4d7285867483.png">
 
-<img width="500" alt="doc-location" src="https://user-images.githubusercontent.com/11561825/149586687-d7a4831e-e67b-4cd0-a271-4682dd9a521e.png">
 
 
 
