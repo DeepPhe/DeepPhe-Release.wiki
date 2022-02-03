@@ -3,7 +3,13 @@
 ## Getting started
 We suggest you start with the [introduction](../blob/master/README.md) to the DeepPhe-XN system.
 
+## Installing DeepPhe-XN
+If you are ready to move on, you can start looking into the [Mac Installation](https://github.com/DeepPhe/DeepPhe-Release/wiki/Mac-Installation-Instructions) or [Windows Installation](https://github.com/DeepPhe/DeepPhe-Release/wiki/Windows-Installation-Instructions) depending on the system you're running.
+
+## After Installation
+Once you have the correct installation installed you should be ready to try some example files. We have a step-by-step guides you can follow to help you through the process. [Mac Quickstart Tutorial](https://github.com/DeepPhe/DeepPhe-Release/wiki/Quickstart-Tutorial-For-Mac) or [Windows Quickstart Tutorial](https://github.com/DeepPhe/DeepPhe-Release/wiki/Quickstart-Tutorial-For-Windows).
+
 ## Beyond the basics
-If you are looking for more detailed information, see the list of links in the sidebar of this page.
+If you are looking for more detailed information beyond installation and a Quickstart tutorial, you can take a look through the links available on the right side of the screen.
 
 
