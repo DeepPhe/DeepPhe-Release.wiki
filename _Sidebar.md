@@ -16,7 +16,7 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac)
 
 
-**Using Your Own Files**  
+**Using DeepPhe-XN With Your Own Files**  
 1\. **[Prepare](Naming-Input-Files)** your documents.   
 2\. **[Start](NotYet)** the DeepPhe-XN system.   
 3\. **[Submit](NotYet)** your documents.   
