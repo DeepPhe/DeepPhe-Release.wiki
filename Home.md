@@ -1,7 +1,7 @@
 
 # Cancer Deep Phenotype Extraction, Translational Mediciine (DeepPhe-XN) 
 ## Getting started
-We suggest you start with the [introduction](../blob/master/README.md) to the DeepPhe-XN system.
+We suggest you start with the [introduction](https://github.com/DeepPhe/DeepPhe-Release/wiki/Introduction) to the DeepPhe-XN system.
 
 ## Installing DeepPhe-XN
 If you are ready to move on, you can start looking into the [Mac Installation](https://github.com/DeepPhe/DeepPhe-Release/wiki/Mac-Installation-Instructions) or [Windows Installation](https://github.com/DeepPhe/DeepPhe-Release/wiki/Windows-Installation-Instructions) depending on the system you're running.
