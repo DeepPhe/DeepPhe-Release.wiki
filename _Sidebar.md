@@ -12,8 +12,8 @@ Open the Pages section (above) to view all pages by title.
 
 
 **Tutorials**\
-**[Windows Quickstart Tutorial](Quickstart-Tutorial-For-Windows)**\
-**[Mac Quickstart Tutorial](Quickstart-Tutorial-For-Mac)**
+&nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
+&nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac)
 
 
 **Using Your Own Files**  
