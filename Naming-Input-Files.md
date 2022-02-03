@@ -1,6 +1,6 @@
-DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
+*NOTE: DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
 
-### DeepPhe input file names
+### DeepPhe Input File Names
 
 Follow these naming conventions to produce better results.  DeepPhe places importance on different sections based on the type of report/note.  Use the following filename suffixes preceded by the underscore ``_`` character:
 
@@ -16,7 +16,7 @@ Pathology Reports:
 Radiology Reports:
 * RAD
 
-#### Example
+## Examples
 
 &nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.11.30_0001_rev.03_NOTE.txt  
 &nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.11.30_0002_rev.01_NOTE.txt  
