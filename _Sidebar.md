@@ -11,10 +11,8 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Mac\/Linux**](Mac-Installation-Instructions)
 
 **Tutorials**
-
-1\. **[Windows Quickstart Tutorial](Quickstart-Tutorial-For-Windows)**.
-
-2\. **[Mac Quickstart Tutorial](Quickstart-Tutorial-For-Mac)**.
+**[Windows Quickstart Tutorial](Quickstart-Tutorial-For-Windows)**.
+**[Mac Quickstart Tutorial](Quickstart-Tutorial-For-Mac)**.
 
 
 **Quick Start**  
