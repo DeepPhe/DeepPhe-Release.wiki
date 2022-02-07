@@ -14,10 +14,6 @@ The DeepPhe Visualizer requires Node.js.  If Node.js is not detected on your sys
 <img width="500" alt="install-location" src="https://user-images.githubusercontent.com/11561825/150008645-5abbe37f-a773-4df4-86d5-1670ee08cd2f.png">
 
 
-<img width="500" alt="doc-location" src="https://user-images.githubusercontent.com/11561825/150008649-fdb064c5-e08f-4b09-bcee-95ef671e64e0.png">
-
-
-
 # Verify Your installation
 
 Once the installer completes, you should see the DeepPhe folder in your Applications Directory (or wherever you chose to install it).  The contents of the installation folder should look as follows:
