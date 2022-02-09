@@ -11,12 +11,13 @@ The DeepPhe Visualizer requires Node.js.  If Node.js is not detected on your sys
 
 2. Run the installer and follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
 
-<img src="https://github.com/DeepPhe/DeepPhe-Release/blob/master/images/Windows_installation/windows_installer_directory.png" width="500"/>
+<img src="images/Windows_installation/windows_installer_directory.png" width="500"/>
 
 
 # Verify Your installation
 
 Once the installer completes, you should see the DeepPhe folder in your Applications Directory (or wherever you chose to install it).  The contents of the installation folder should look as follows:
 
-<img src="https://github.com/DeepPhe/DeepPhe-Release/blob/master/images/Windows_installation/windows_installer_verify_installation.png" width="500"/>
+<img src="images/Windows_installation/windows_installer_verify_installation.png" width="500"/>
+
 

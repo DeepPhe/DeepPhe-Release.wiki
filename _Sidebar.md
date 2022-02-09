@@ -1,35 +1,30 @@
 Open the Pages section (above) to view all pages by title.
 
-[**Introduction**](Introduction)  
+[**Introduction**](Introduction)
 
-[**Wiki Conventions**](Wiki-Style)  
+[**Wiki Conventions**](Wiki-Style)
 
-[**System Requirements**](NotYet)   
+[**System Requirements**](NotYet)
 
 **Installation**  
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
-&nbsp;&nbsp; [**Mac\/Linux**](Mac-%5C-Linux-Installation-Instructions)
+&nbsp;&nbsp; [**Mac\/Linux**](Mac-Linux-Installation-Instructions)
 
 
 **Tutorials**\
 &nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
-&nbsp;&nbsp; [**Mac\/Quickstart Tutorial**](Quickstart-Tutorial-for-Mac%5CLinux)
+&nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac-Linux)
 
 
-**Using DeepPhe-XN With Your Own Files**  
-1\. **[Prepare](Naming-Input-Files)** your documents.   
-2\. **[Start](NotYet)** the DeepPhe-XN system.   
-3\. **[Submit](NotYet)** your documents.   
-4\. **[Inspect](DeepPhe-Output)** the output (*optional*).   
-5\. **[View](../../DeepPhe-Viz/blob/master/README.md)** results: DeepPhe-Viz (*optional*).    
+**Using DeepPhe-XN With Your Own Files** \
+&nbsp;&nbsp; [**Preparing Your Input Files**](Naming-Input-Files)\
+&nbsp;&nbsp; [**Configuring DeepPhe-XN GUI**](Config_GUI)
 
 
-**General Information**   
-
-**[Advanced Topics](Advanced-Topics)**  
-&nbsp;&nbsp; [**Filename Conventions**](Naming-Input-Files)   
+**Advanced Topics**\
+&nbsp;&nbsp; [**Using DeepPhe-XN Visualizer**](DeepPhe-XN-Viz)\
 &nbsp;&nbsp; [**Section Types**](NotYet)   
-&nbsp;&nbsp; [**Optional Output Types**](NotYet)   
+&nbsp;&nbsp; [**Additional Output File Types**](Additional-Output-Files)   
 &nbsp;&nbsp; [**Pipeline Details**](NotYet)\
 &nbsp;&nbsp; [**Example File Data Specifics**](Example-File-Data-Specifics)
 

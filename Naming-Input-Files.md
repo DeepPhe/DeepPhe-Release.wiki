@@ -18,12 +18,13 @@ Radiology Reports:
 
 ## Examples
 
-&nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.11.30_0001_rev.03_NOTE.txt  
-&nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.11.30_0002_rev.01_NOTE.txt  
-&nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.12.01_0001_rev.01_PATH.txt  
-&nbsp;&nbsp;&nbsp;&nbsp; patient123456_2019.12.03_0001_rev.01_DS.txt  
-  
-&nbsp;&nbsp;&nbsp;&nbsp; patient001234.2019.12.01_0001_rev.01.NOTE.txt  
+<img src="images/Preparing_input_files/example_file_names.png"/>
+
+&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc1_RAD.txt\
+&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc2_SP.txt\
+&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc3_NOTE.txt\
+&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc4_DS.txt\
+&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc9_PATH.txt 
 
 ### Explanation of the origin of the abbreviations used
 - PGN - Progress Note
