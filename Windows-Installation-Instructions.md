@@ -7,7 +7,7 @@ The DeepPhe Visualizer requires Node.js.  If Node.js is not detected on your sys
 
 # Run the DeepPhe Installer
 
-1. Download the DeepPhe Installer from this URL: [DeepPhe_windows-x64_4.0.2.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/refs%2Fheads%2Fmain/DeepPhe_windows-x64_4.0.2.exe)
+1. Download the DeepPhe Installer from this URL: [DeepPhe_windows.exe](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe_windows.exe)
 
 2. Run the installer and follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
 
