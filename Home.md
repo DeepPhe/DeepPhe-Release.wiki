@@ -1,5 +1,5 @@
 
-# Cancer Deep Phenotype Extraction, Translational Mediciine (DeepPhe-XN) 
+# Cancer Deep Phenotype Extraction, Translational Medicine (DeepPhe-XN) 
 ## Getting started
 We suggest you start with the [introduction](Introduction) to the DeepPhe-XN system.
 
