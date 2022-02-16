@@ -6,7 +6,7 @@ DeepPhe can only process plain text files.  It does not handle files with embedd
 
 DeepPhe associates notes with patients based upon directory structure.  Create a single directory to contain a collection of patients.  Within that directory create a directory per patient.  Place all notes associated with a patient in that patient's directory.
 
-#### Example
+#### Structure of Example Notes Directory
 
 <img width="471" alt="dir_structure" src="https://user-images.githubusercontent.com/11561825/154339009-39c6863e-2f25-4edb-84b4-63c0584bfd40.png">
 
