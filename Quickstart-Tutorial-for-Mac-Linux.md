@@ -4,14 +4,14 @@ Before beginning this tutorial, please install DeepPhe for [Mac-Linux](Mac-Linux
 
 This tutorial will take you through the following steps:
 1. Starting the DeepPhe Database
-2. Starting the DeepPhe GUI
-3. Configuring the DeepPhe GUI to process the provided example fictitious patient reports
+2. Starting the DeepPhe Pipeline Runner GUI
+3. Configuring the DeepPhe Pipeline Runner GUI to process the provided example fictitious patient reports
 4. Processing the fictitious patient reports and saving the results to the DeepPhe Database, and to various output files
 5. Viewing the results in the DeepPhe Visualizer
 
 ## Starting the DeepPhe Database
 
-The first thing we will need to do is start the DeepPhe database so the DeepPhe GUI has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
+The first thing we will need to do is start the DeepPhe database so the DeepPhe Pipeline Runner GUI has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
 
 DeepPhe uses a Neo4j Database to store results.  To start the DeepPhe database, go to your DeepPhe installation directory ("DeepPhe" in your Applications folder by default), and click the start-neo4j.command.  
 
@@ -25,9 +25,9 @@ Once the DeepPhe Database is running you will see a terminal that looks as follo
 
 Those familiar with databases can monitor this window for debug messages written by DeepPhe.  Most users can happily ignore this window, but it *must* remain open while using DeepPhe or the DeepPhe-Visualizer.
 
-## Starting the DeepPhe GUI
+## Starting the DeepPhe Pipeline Runner GUI
 
-Now that the database is running, we are ready to start the DeepPhe GUI.  We start the DeepPhe GUI by clicking on the DeepPhe GUI icon in the DeepPhe directory inside the DeepPhe installation folder.
+Now that the database is running, we are ready to start the DeepPhe Pipeline Runner GUI.  We start the DeepPhe Pipeline Runner GUI by clicking on the DeepPhe GUI icon in the DeepPhe directory inside the DeepPhe installation folder.
 
 Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe subdirectory:
 
@@ -37,9 +37,9 @@ Then click the DeepPheGUI executable:
 
 <img src="images/Mac_Quickstart/mac_quick_start_GUI_2.png" width="500"/>
 
-## Configuring the DeepPhe GUI 
+## Configuring the DeepPhe Pipeline Runner GUI 
 
-Welcome to the DeepPhe GUI
+Welcome to the DeepPhe Pipeline Runner GUI
 
 <img src="images/Preparing_input_files/Config_Params.png" width="1000"/>
 
@@ -56,17 +56,16 @@ Before we run, we first need to configure the GUI to process the example patient
 
 ## Process Patient Reports
 
-We are all set and ready to run.  To run DeepPhe, click the green button at the top of the screen that looks like a person on a run.
+We are all set and ready to run.  To run the DeepPhe phenotype summarization pipeline, click the green button at the top of the screen that looks like a person on a run.
 
-DeepPhe will run and display a "COMPLETE" message when it's finished.
+The DeepPhe phenotype summarization pipeline will run and display a "COMPLETE" message when it's finished.
 
 <img src="images/Mac_Quickstart/mac_quick_complete_gui.png" width="1000"/>
 
-Depending on the version of DeepPhe you are running, DeepPhe will either close automatically or ask you to press a button to close DeepPhe.  If the DeepPhe software didn't close automatically, you can close it now.
 
 ## View Results in the DeepPhe Visualizer
 
-With the patient reports processed by DeepPhe, we can now view the results written to the database in the DeepPhe Visualizer.
+With the patient reports processed by the DeepPhe phenotype summarization pipeline, we can now view the results written to the database in the DeepPhe Visualizer.
 
 Open your Applications folder and click on the DeepPhe Folder, and click on the DeepPhe-Viz subdirectory:
 
