@@ -39,8 +39,8 @@ Welcome to the DeepPhe Pipeline Runner GUI
 
 Before we run, we first need to configure the GUI to process the example patient reports.  Set the parameters as follows:
 
-* <code>InputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocs
-* <code>OutputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
+* <code>InputDirectory:</code> \Users\yourHomeDirectory\DeepPheDocs
+* <code>OutputDirectory:</code> \Users\yourHomeDirectory\DeepPheDocsOutput (directory must exist on filesystem)
 * <code>StartNeo4j:</code> (leave blank)
 * <code>StopNeo4j:</code> (leave blank)
 * <code>Neo4jUri:</code> bolt://127.0.0.1:7687
