@@ -8,13 +8,13 @@ DeepPhe associates notes with patients based upon directory structure.  Create a
 
 #### Example
 
-breast_cancer_corpus/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_RAD.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient02/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hospitalA_visit4_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; procedureXX_DS.txt<br>
+DeepPheDocs/input/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc2_SP.txt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc4_NOTE.txt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient2/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient2_doc3_RAD.txt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient2_doc4_SP.txt<br>
 
 
 
