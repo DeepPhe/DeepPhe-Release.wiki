@@ -1,8 +1,8 @@
 Open the Pages section (above) to view all pages by title.
 
-[**Introduction**](Introduction)
+[**Project Goal**](Introduction)
 
-[**Wiki Conventions**](Wiki-Style)
+
 
 [**System Requirements**](NotYet)
 
@@ -41,5 +41,6 @@ Open the Pages section (above) to view all pages by title.
 [**Funding**](Funding)   
 **[Contact / Help](Contact---Help)**
 
+[**Wiki Conventions**](Wiki-Style)
 
 
