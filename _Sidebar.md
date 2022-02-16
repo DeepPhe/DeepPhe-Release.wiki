@@ -10,7 +10,8 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
 &nbsp;&nbsp; [**Mac\/Linux**](Mac-Linux-Installation-Instructions)
 
-**Configuration**
+**Preparing your data for the pipeline**
+&nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)\
 
 **Tutorials**\
 &nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
@@ -18,7 +19,7 @@ Open the Pages section (above) to view all pages by title.
 
 
 **Using DeepPhe-XN With Your Own Files** \
-&nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)\
+
 &nbsp;&nbsp; [**Configuring Pipeline Runner GUI**](Pipeline-Runner-GUI-Configuration)
 
 
