@@ -10,14 +10,6 @@ DeepPhe associates notes with patients based upon directory structure.  Create a
 
 <img width="471" alt="dir_structure" src="https://user-images.githubusercontent.com/11561825/154339009-39c6863e-2f25-4edb-84b4-63c0584bfd40.png">
 
-DeepPheDocs/input/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc2_SP.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc4_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient2/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient2_doc3_RAD.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fake_patient2_doc4_SP.txt<br>
-
 
 
 ### DeepPhe Input File Names
