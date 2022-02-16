@@ -1,4 +1,6 @@
-*NOTE: DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
+### DeepPhe input files
+
+DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
 
 ### DeepPhe input file directories
 
