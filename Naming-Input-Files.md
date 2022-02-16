@@ -1,5 +1,21 @@
 *NOTE: DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
 
+### DeepPhe input file directories
+
+DeepPhe associates notes with patients based upon directory structure.  Create a single directory to contain a collection of patients.  Within that directory create a directory per patient.  Place all notes associated with a patient in that patient's directory.
+
+#### Example
+
+breast_cancer_corpus/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_NOTE.txt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_RAD.txt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient02/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hospitalA_visit4_NOTE.txt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; procedureXX_DS.txt<br>
+
+
+
 ### DeepPhe Input File Names
 
 Follow these naming conventions to produce better results.  DeepPhe places importance on different sections based on the type of report/note.  Use the following filename suffixes preceded by the underscore ``_`` character:
@@ -35,16 +51,3 @@ Radiology Reports:
 - RAD - Radiology Report
 
 
-### DeepPhe input file directories
-
-DeepPhe associates notes with patients based upon directory structure.  Create a single directory to contain a collection of patients.  Within that directory create a directory per patient.  Place all notes associated with a patient in that patient's directory.
-
-#### Example
-
-breast_cancer_corpus/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_RAD.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient02/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hospitalA_visit4_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; procedureXX_DS.txt<br>
