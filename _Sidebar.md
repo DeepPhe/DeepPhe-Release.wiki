@@ -17,8 +17,8 @@ Open the Pages section (above) to view all pages by title.
 
 
 **Using DeepPhe-XN With Your Own Files** \
-&nbsp;&nbsp; [**Preparing Your Input Files**](Naming-Input-Files)\
-&nbsp;&nbsp; [**Configuring DeepPhe-XN GUI**](Config_GUI)
+&nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)\
+&nbsp;&nbsp; [**Configuring Pipeline Runner GUI**](Pipeline-Runner-GUI-Configuration)
 
 
 **Advanced Topics**\

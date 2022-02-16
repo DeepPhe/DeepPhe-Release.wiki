@@ -4,8 +4,8 @@ Before beginning this tutorial, please install DeepPhe for [Windows](Windows-Ins
 
 This tutorial will take you through the following steps:
 1. Starting the DeepPhe Database
-2. Starting the DeepPhe GUI
-3. Configuring the DeepPhe GUI to process the provided example fictitious patient reports
+2. Starting the DeepPhe Pipeline Runner GUI
+3. Configuring the DeepPhe Pipeline Runner GUI to process the provided example fictitious patient reports
 4. Processing the fictitious patient reports and saving the results to the DeepPhe Database, and to various output files
 5. Viewing the results in the DeepPhe Visualizer
 
@@ -21,19 +21,19 @@ Once the DeepPhe Database is running you will see a terminal that looks as follo
 
 <img src="images/Windows_Quickstart/win_quick_step_2.png" width="500"/>
 
-Those familiar with databases can monitor this window for debug messages written by DeepPhe.  Most users can happily ignore this window, but it *must* remain open while using DeepPhe or the DeepPhe-Visualizer.
+Those familiar with databases can monitor this window for debug messages written by DeepPhe.  Most users can happily ignore this window, but it *must* remain open while using the DeepPhe Pipeline Runner GUI or the DeepPhe Visualizer.
 
-## Starting the DeepPhe GUI
+## Starting the DeepPhe Pipeline Runner GUI
 
-Now that the database is running, we are ready to start the DeepPhe GUI.  
+Now that the database is running, we are ready to start the DeepPhe Pipeline Runner GUI.  
 
 Open your Start Menu and click on the DeepPheGUI shortcut. 
 
 <img src="images/Windows_Quickstart/win_quick_start_GUI.png" width="500"/>
 
-## Configuring the DeepPhe GUI 
+## Configuring the DeepPhe Pipeline Runner GUI 
 
-Welcome to the DeepPhe GUI
+Welcome to the DeepPhe Pipeline Runner GUI
 
 <img src="images/Preparing_input_files/Config_Params.png" width="1000"/>
 
@@ -49,17 +49,16 @@ Before we run, we first need to configure the GUI to process the example patient
 
 ## Process Patient Reports
 
-We are all set and ready to run.  To run DeepPhe, click the green button at the top of the screen that looks like a person on a run.
+We are all set and ready to run.  To run the DeepPhe Phenotype Summarization Pipeline, click the green button at the top of the screen that looks like a person on a run.
 
-DeepPhe will run and display a "COMPLETE" message when it's finished.
+DeepPhe will run all documents through the phenotype summarization pipeline and display a "COMPLETE" message when it's finished.
 
 <img src="images/Windows_Quickstart/win_quick_finished.png" width="1000"/>
 
-Depending on the version of DeepPhe you are running, DeepPhe will either close automatically or ask you to press a button to close DeepPhe.  If the DeepPhe software didn't close automatically, you can close it now.
 
 ## View Results in the DeepPhe Visualizer
 
-With the patient reports processed by DeepPhe, we can now view the results written to the database in the DeepPhe Visualizer.
+With the patient reports processed by the DeepPhe phenotype summarization pipeline, we can now view the results written to the database in the DeepPhe Visualizer.
 
 
 Open your start menu and then click the Start Visualizer shortcut:
