@@ -11,14 +11,19 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 1. Download the DeepPhe Installer from this URL: [DeepPhe.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe.dmg)
 
-2. Run the installer and follow the on screen prompts. You will be prompted to choose an installation directory for DeepPhe.
+2. Run the installer.
 
-3. <code>DeepPheDocs</code> is a folder that will contain an input folder and an output folder. <code>DeepPheDocs</code> will be automatically placed on your desktop for ease of access, you can change the destination of this folder to a different location after installation if you wish.
+3. You may see a warning that looks as follows:
+<img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png" height="300">
 
-*Note: System might complain about installation due to the fact that Mac cannot search through the file for malware. Follow the instructions provided in the message to open DeepPhe anyways.
+4. This warning alerts a user that the developer of the software you are installing isn't known to Apple.  This is common with open source applications such as DeepPhe.  To bypass the warning, open System Preferences -> Security & Privacy and click "Open Anyway"
+<img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-system-prefs-security-general-open-anyway.png" height="500">
+
+5. Once the installer runs, follow the on screen prompts. You will be prompted to choose an installation directory for DeepPhe.
+
+6. <code>DeepPheDocs</code> is a folder that will contain an input folder and an output folder. <code>DeepPheDocs</code> will be automatically placed on your desktop for ease of access, you can change the destination of this folder to a different location after installation if you wish.
 
 <img src="images/Mac_installation/mac_installer_directory.png" width="500"/>
-
 
 # Verify Your installation
 
