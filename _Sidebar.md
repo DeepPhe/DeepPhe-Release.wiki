@@ -26,14 +26,16 @@ Open the Pages section (above) to view all pages by title.
 
 
 
-
-
-
-**Advanced Topics**\
+**Example Files Description**\
+<!-- we want HTML/Web browser section, CSV section, JSON section, "specifics" for analysis/testing/verification -->
 &nbsp;&nbsp; [**Using DeepPhe-XN Visualizer**](DeepPhe-XN-Viz)\
 &nbsp;&nbsp; [**Additional Output File Types**](Additional-Output-Files)   
-&nbsp;&nbsp; [**Pipeline Description**](NotYet)\
 &nbsp;&nbsp; [**Example File Data Specifics**](Example-File-Data-Specifics)
+
+
+**About the DeepPhe Pipeline**\
+<!-- document summarization, patient summarization -->
+&nbsp;&nbsp; [**Pipeline Description**](NotYet)\
 
 **[Licensing](../blob/master/README.md#licensing)**  
 [**Funding**](Funding)   
