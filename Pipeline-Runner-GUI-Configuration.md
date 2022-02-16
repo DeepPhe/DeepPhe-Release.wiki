@@ -1,6 +1,6 @@
-## Configuring the DeepPhe GUI
+## Configuring the DeepPhe Pipeline Runner GUI
 
-Welcome to the DeepPhe GUI
+Welcome to the DeepPhe Pipeline Runner GUI
 
 <img src="images/Preparing_input_files/Config_Params.png" width="1000"/>
 
