@@ -1,30 +1,32 @@
 Open the Pages section (above) to view all pages by title.
 
-[**Introduction**](Introduction)  
+[**Introduction**](Introduction)
 
-[**Wiki Conventions**](Wiki-Style)  
+[**Wiki Conventions**](Wiki-Style)
 
-[**System Requirements**](NotYet)   
+[**System Requirements**](NotYet)
 
-**[Installation](NotYet)**  
-&nbsp;&nbsp; [**Windows**](NotYet)  
-&nbsp;&nbsp; [**Mac\/Linux**](NotYet)
-
-**[Quick Start](NotYet)**  
-1\. **[Prepare](Naming-Input-Files)** your documents.   
-2\. **[Start](NotYet)** the DeepPhe-CR system.   
-3\. **[Submit](NotYet)** your documents.   
-4\. **[Inspect](DeepPhe-Output)** the output (*optional*).   
-5\. **[View](../../DeepPhe-Viz/blob/master/README.md)** results: DeepPhe-Viz (*optional*).    
+**Installation**  
+&nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
+&nbsp;&nbsp; [**Mac\/Linux**](Mac-Linux-Installation-Instructions)
 
 
-**[General Information](NotYet)**   
+**Tutorials**\
+&nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
+&nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac-Linux)
 
-**[Advanced Topics](Advanced-Topics)**  
-&nbsp;&nbsp; [**Filename Conventions**](Naming-Input-Files)   
+
+**Using DeepPhe-XN With Your Own Files** \
+&nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)\
+&nbsp;&nbsp; [**Configuring Pipeline Runner GUI**](Pipeline-Runner-GUI-Configuration)
+
+
+**Advanced Topics**\
+&nbsp;&nbsp; [**Using DeepPhe-XN Visualizer**](DeepPhe-XN-Viz)\
 &nbsp;&nbsp; [**Section Types**](NotYet)   
-&nbsp;&nbsp; [**Optional Output Types**](NotYet)   
-&nbsp;&nbsp; [**Pipeline Details**](NotYet)   
+&nbsp;&nbsp; [**Additional Output File Types**](Additional-Output-Files)   
+&nbsp;&nbsp; [**Pipeline Details**](NotYet)\
+&nbsp;&nbsp; [**Example File Data Specifics**](Example-File-Data-Specifics)
 
 **[Licensing](../blob/master/README.md#licensing)**  
 [**Funding**](Funding)   
