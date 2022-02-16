@@ -55,7 +55,6 @@ DeepPhe will run and display a "COMPLETE" message when it's finished.
 
 <img src="images/Windows_Quickstart/win_quick_finished.png" width="1000"/>
 
-Depending on the version of DeepPhe you are running, DeepPhe will either close automatically or ask you to press a button to close DeepPhe.  If the DeepPhe software didn't close automatically, you can close it now.
 
 ## View Results in the DeepPhe Visualizer
 
