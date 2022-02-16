@@ -23,9 +23,8 @@ Open the Pages section (above) to view all pages by title.
 
 **Advanced Topics**\
 &nbsp;&nbsp; [**Using DeepPhe-XN Visualizer**](DeepPhe-XN-Viz)\
-&nbsp;&nbsp; [**Section Types**](NotYet)   
 &nbsp;&nbsp; [**Additional Output File Types**](Additional-Output-Files)   
-&nbsp;&nbsp; [**Pipeline Details**](NotYet)\
+&nbsp;&nbsp; [**Pipeline Description**](NotYet)\
 &nbsp;&nbsp; [**Example File Data Specifics**](Example-File-Data-Specifics)
 
 **[Licensing](../blob/master/README.md#licensing)**  
