@@ -15,8 +15,6 @@ Open the Pages section (above) to view all pages by title.
 &nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac-Linux)
 
 **Using DeepPhe-XN With Your Own Files** \
-\
-**Preparing your data for the pipeline**
 
 &nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)
 
