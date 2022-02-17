@@ -1,6 +1,6 @@
 Open the Pages section (above) to view all pages by title.
 
-[**Mission**](Introduction)
+[**Mission**](Mission Statement)
 
 
 
