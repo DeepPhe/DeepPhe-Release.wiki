@@ -8,8 +8,7 @@ DeepPhe associates notes with patients based upon directory structure.  Create a
 
 #### Structure of Example Notes Directory
 
-<img width="471" alt="dir_structure" src="https://user-images.githubusercontent.com/11561825/154339009-39c6863e-2f25-4edb-84b4-63c0584bfd40.png">
-
+<img src="images/Preparing_input_files/example_list_structure.png" width="500"/>
 
 
 ### DeepPhe Input File Names
@@ -30,13 +29,8 @@ Radiology Reports:
 
 ## Examples
 
-<img src="images/Preparing_input_files/example_file_names.png"/>
+<img src="images/Preparing_input_files/example_file_names_list.png" width="500"/>
 
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc1_RAD.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc2_SP.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc3_NOTE.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc4_DS.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc9_PATH.txt 
 
 ### Explanation of the origin of the abbreviations used
 - PGN - Progress Note
