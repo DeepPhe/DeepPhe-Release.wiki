@@ -2,7 +2,7 @@
 * [Windows Instructions](#windows)
 <a id="mac"/>
 
-## View Results in the DeepPhe Visualizer For Mac
+# View Results in the DeepPhe Visualizer For Mac
 
 With the patient reports processed by DeepPhe, we can now view the results written to the database in the DeepPhe Visualizer.
 
@@ -24,7 +24,7 @@ The DeepPhe Visualizer will automatically open in a browser window.
 
 <a id="windows"/>
 
-## View Results in the DeepPhe Visualizer For Windows
+# View Results in the DeepPhe Visualizer For Windows
 
 With the patient reports processed by DeepPhe, we can now view the results written to the database in the DeepPhe Visualizer.
 
