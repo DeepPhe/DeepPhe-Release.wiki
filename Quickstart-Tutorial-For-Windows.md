@@ -53,7 +53,6 @@ We are all set and ready to run.  To run the DeepPhe Phenotype Summarization Pip
 
 DeepPhe will run all documents through the phenotype summarization pipeline and display a "COMPLETE" message when it's finished.
 
-<img src="images/Windows_Quickstart/win_quick_finished.png" width="1000"/>
 
 
 ## View Results in the DeepPhe Visualizer
