@@ -47,6 +47,8 @@ Before we run, we first need to configure the GUI to process the example patient
 * <code>Neo4jUser:</code> neo4j
 * <code>Neo4jPass:</code> neo4jpass
 
+### Make sure to press 'ENTER' after every field input
+
 ## Process Patient Reports
 
 We are all set and ready to run.  To run the DeepPhe Phenotype Summarization Pipeline, click the green button at the top of the screen that looks like a person on a run.
