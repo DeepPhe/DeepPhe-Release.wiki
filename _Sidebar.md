@@ -8,7 +8,7 @@ Open the Pages section (above) to view all pages by title.
 
 **Installation**  
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
-&nbsp;&nbsp; [**Mac\/Linux**](Mac-Linux-Installation-Instructions)
+&nbsp;&nbsp; [**Mac**](Mac-Linux-Installation-Instructions)
 
 **Quickstart** \
 &nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
