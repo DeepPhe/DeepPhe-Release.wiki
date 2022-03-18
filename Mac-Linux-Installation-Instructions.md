@@ -1,4 +1,13 @@
-_**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detected on your system, the installer will attempt to install it using the Home-brew package manager.  If you do not have Homebrew installed on your system, the installer will attempt to install that as well.  If you want to install these prerequisites yourself you can install Home-brew running the following commands:_
+**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detected on your system, the installer give you the option to not install the Visualizer.  
+
+If you do not already have Node.js on your system, there are two ways to install it:
+1. Download and run the Node.js installer
+2. Using Homebrew, a command line tool for installing software.
+ 
+### Installing Node.js using an installer
+If you'd like to use an installer, simply download and install this package: https://nodejs.org/dist/v16.14.2/node-v16.14.2.pkg
+
+### Installing Node.js using Home-brew
 
 1. Install Homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
@@ -13,15 +22,9 @@ _**Optional**: The DeepPhe Visualizer requires Node.js.  If Node.js is not detec
 
 2. Run the installer.
 
-3. You may see a warning that looks as follows:
-<img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png" height="300">
+3. Once the installer runs, follow the on screen prompts. You will be prompted to choose an installation directory for DeepPhe.
 
-4. This warning alerts a user that the developer of the software you are installing isn't known to Apple.  This is common with open source applications such as DeepPhe.  To bypass the warning, open System Preferences -> Security & Privacy and click "Open Anyway"
-<img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-system-prefs-security-general-open-anyway.png" height="500">
-
-5. Once the installer runs, follow the on screen prompts. You will be prompted to choose an installation directory for DeepPhe.
-
-6. <code>DeepPheDocs</code> is a folder that will contain an input folder and an output folder. <code>DeepPheDocs</code> will be automatically placed on your desktop for ease of access, you can change the destination of this folder to a different location after installation if you wish.
+4. <code>DeepPheDocs</code> is a folder that will contain an input folder and an output folder. <code>DeepPheDocs</code> will be automatically placed on your desktop for ease of access, you can change the destination of this folder to a different location after installation if you wish.
 
 <img src="images/Mac_installation/mac_installer_directory.png" width="500"/>
 
