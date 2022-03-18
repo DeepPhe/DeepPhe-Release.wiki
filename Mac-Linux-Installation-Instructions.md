@@ -7,7 +7,7 @@ If you do not already have Node.js on your system, there are two ways to install
 ### Installing Node.js using an installer
 If you'd like to use an installer, simply download and install this package: https://nodejs.org/dist/v16.14.2/node-v16.14.2.pkg
 
-### Installing Node.js using Home-brew
+### Installing Node.js using Homebrew
 
 1. Install Homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
