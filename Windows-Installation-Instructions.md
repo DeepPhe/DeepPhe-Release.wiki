@@ -1,6 +1,10 @@
 # Required Prerequisite:
 
-The DeepPhe Visualizer requires Node.js.  If Node.js is not detected on your system, the installer will exit.  To install Node.js, please visit: https://nodejs.org/en/download.
+The DeepPhe Visualizer requires **64-bit** Node.js.  If Node.js is not detected on your system, the installer will give you the option to not install the visualizer.  
+
+To install **64-bit** Node.js, please download and run the following installer: https://nodejs.org/dist/v16.14.2/node-v16.14.2-x64.msi
+
+
 
 
 
