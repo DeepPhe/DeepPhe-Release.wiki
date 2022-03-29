@@ -34,5 +34,5 @@ Once the installer completes, you should see the DeepPhe folder in your Applicat
 
 <img src="images/Mac_installation/mac_installer_verify_installation.png" width="500"/>
 
-After installation you can checkout our [Quickstart Guide](Quickstart-Tutorial-For-Mac) to help you get used to the interface! 
+After installation you can checkout our [Quickstart Guide](Quickstart-Tutorial-For-Mac-Linux) to help you get used to the interface! 
 
