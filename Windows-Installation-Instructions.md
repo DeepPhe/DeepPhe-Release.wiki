@@ -7,14 +7,25 @@ To install **64-bit** Node.js, please download and run the following installer: 
 
 
 
-<img src="images/Windows_installation/warning1.png" width="500"/>
-<img src="images/Windows_installation/warning2.png" width="500"/>
-
 # Run the DeepPhe Installer
 
 1. Download the DeepPhe Installer from this URL: [DeepPhe_windows.exe](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe_windows.exe)
 
-2. Run the installer and follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
+2. Run the file that you just downloaded: DeepPhe_windows.exe 
+
+## Bypass Warnings
+
+Since DeepPhe is niche software, it is not yet known to Microsoft.  Therefore, when the installer is opened, you will see the following warning: 
+
+<img src="images/Windows_installation/warning1.png" width="500"/>
+
+To bypass the warning, click "More Info."  You can see that DeepPhe is digitally signed by the University of Pittsburgh and click "Run Anyway" to agree to start the installer.
+
+<img src="images/Windows_installation/warning2.png" width="500"/> 
+
+Finally, you will be asked if you'd like to allow DeepPhe to make changes to your device.   Click "Yes",
+
+## Once the installer runs and you've bypassed the warnings, follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
 
 <img src="images/Windows_installation/windows_installer_directory.png" width="500"/>
 
