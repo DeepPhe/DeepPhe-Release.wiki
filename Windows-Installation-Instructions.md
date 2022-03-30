@@ -7,7 +7,8 @@ To install **64-bit** Node.js, please download and run the following installer: 
 
 
 
-
+<img src="images/Windows_installation/warning1.png" width="500"/>
+<img src="images/Windows_installation/warning2.png" width="500"/>
 
 # Run the DeepPhe Installer
 
