@@ -25,7 +25,9 @@ To bypass the warning, click "More Info."  You can see that DeepPhe is digitally
 
 Finally, you will be asked if you'd like to allow DeepPhe to make changes to your device.   Click "Yes",
 
-## Once the installer runs and you've bypassed the warnings, follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
+## Continue installation
+
+Once the installer runs and you've bypassed the warnings, follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
 
 <img src="images/Windows_installation/windows_installer_directory.png" width="500"/>
 
