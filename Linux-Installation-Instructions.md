@@ -5,24 +5,34 @@
 sudo update-alternatives --config java
 ```
 
-2.  Press Enter (to keep the current system selection and not break anything for other users)
+You should see a display like the following
+```
+There are 3 programs which provide 'java'.
 
-3.  If you see java-1.8.0-openjdk.x86_64 or any other java-1.8 variant listed, continue to the Installing Neo4j section.
+  Selection    Command
+-----------------------------------------------
+   1           java-11-openjdk.x86_64 (/usr/lib/jvm/java-11-openjdk-11.0.14.1.1-1.el7_9.x86_64/bin/java)
+*+ 2           java-1.8.0-openjdk.x86_64 (/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64/jre/bin/java)
+   3           java-1.7.0-openjdk.x86_64 (/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.261-2.6.22.2.el7_8.x86_64/jre/bin/java)
+```
+2.  **If you see java-1.8.0-openjdk.x86_64 or any other java-1.8 variant listed**, press the corresponding number to set that as your global Java version.
 
-4.  Since Java 1.8 isn't installed, install it:
+3.  **If you do not see a Java 1.8 variant listed**, install it:
 ```markdown
 sudo apt-get update
 sudo apt-get install openjdk-8-jdk
 ```  
-Here we provide install instructions for Debian/Ubuntu systems, but if your system is different, install it they way you normally would.  DeepPhe does not require Debian/Ubuntu.
+4. Repeat step 1 and 2 from this section to set Java 1.8 as your global Java version.
 
-5.  We will come back to this later.  It's only important now that you see Java 1.8 listed when you execute the command:
+# Install Apache Maven
+
+1. Maven is available as a package on most linux systems.  On Debian/Ubuntu system, you can install it using the following commands:
 ```markdown
-sudo update-alternatives --config java
+sudo apt-get update
+sudo apt-get install maven
 ```
-Again, press enter to keep the current settings.
 
-# Installing Neo4j
+# Install Neo4j
 
 1. Download [neo4j-community-3.5.12-unix.tar.gz](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/neo4j-community-3.5.12-unix.tar.gz)
 
