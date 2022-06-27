@@ -1,3 +1,5 @@
+These instruction assume some familiarity with your chosen distribution of Linux.  These instructions assume the user of Debian/Ubuntu, however that is not a requirement.  Any popular Linux distribution should be compatible with DeepPhe.
+
 # Install Java 1.8 if it is not already installed
 
 1.  Determine the installed Java versions:
