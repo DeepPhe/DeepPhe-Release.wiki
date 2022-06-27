@@ -160,7 +160,7 @@ NEO4J_HOME=/opt/neo4j-community-3.5.12
 JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64
 ```
 
-# Copy DeepPhe Neo4j Plugin and Database to Neo4j directory. 
+# Copy DeepPhe Neo4j plugin and database to the Neo4j directory 
 
 1. In the scripts directory, run reset-db.sh:
 
