@@ -1,11 +1,11 @@
 # Install Java 1.8 if it is not already installed
 
-1.  Determine the installed Java versions
+1.  Determine the installed Java versions:
 ```markdown
 sudo update-alternatives --config java
 ```
 
-You should see a display like the following
+You should see a display like the following:
 ```
 There are 3 programs which provide 'java'.
 
@@ -32,7 +32,7 @@ sudo apt-get update
 sudo apt-get install maven
 ```
 
-2. Check to see that Maven is using Java 1.8
+2. Check to see that Maven is using Java 1.8:
 ```markdown
 mvn -v
 ```
@@ -50,25 +50,26 @@ The Java version is on line 3.
 
 # Install Neo4j
 
-1. Download [neo4j-community-3.5.12-unix.tar.gz](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/neo4j-community-3.5.12-unix.tar.gz)
+1. Download [neo4j-community-3.5.12-unix.tar.gz](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/neo4j-community-3.5.12-unix.tar.gz):
 
 ```markdown
 wget https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/neo4j-community-3.5.12-unix.tar.gz
 ```
 
-2. Extract to a directory (e.g., /opt)
+2. Extract to a directory (e.g., /opt):
 ```markdown
 tar xvf neo4j-community-3.5.12-unix.tar.gz -C /opt
 ```
 
-The above command will extract the neo4j software to the /opt/neo4j-community-3.5.12.  **Important**: Whichever directory you choose, you will need to remember in order to set your NEO4J_HOME later.
+The above command will extract the neo4j software to the /opt/neo4j-community-3.5.12.  
+**Important**: Whichever directory you choose, you will need to remember in order to set your NEO4J_HOME later.
 
-3. Change to the bin directory of Neo4j
+3. Change to the bin directory of Neo4j:
 ```markdown
 cd /opt/neo4j-community-3.5.12/bin
 ```
 
-4. Set the initial Neo4j password to "neo4jpass"
+4. Set the initial Neo4j password to "neo4jpass":
 
 ```markdown
 ./neo4j-admin set-initial-password neo4jpass
@@ -81,36 +82,36 @@ cd /opt/neo4j-community-3.5.12/bin
 wget https://github.com/DeepPhe/DeepPhe-Release/archive/refs/tags/xn0.4.1.tar.gz
 ```
 
-2.  Extract to a directory (e.g., /opt)
+2.  Extract to a directory (e.g., /opt):
 ```markdown
 tar xvf xn0.4.1.tar.gz -C /opt
 ```
 
 3. This will create a directory called DeepPhe-Release-xn0.4.1 in whichever directory you specified.
 
-# Prepare DeepPhe Example Files
+# Prepare the DeepPhe example files
 
-1. Download Example Files
+1. Download the DeepPhe example files:
 ```markdown
 cd ~
 wget https://github.com/DeepPhe/dphe-examples/archive/refs/tags/v20210827.tar.gz
 ```
 
-2. Extract the Example Files to a directory where you can keep documents, e.g., a docs folder in your home directory
+2. Extract the Example Files to a directory where you can keep documents, e.g., a docs folder in your home directory:
 ```markdown
 cd ~
 mkdir docs
 tar xvf v20210827.tar.gz -C docs
 ```
 
-3. Rename the example file folder something a little nicer
+3. Rename the example file folder to something a little nicer:
 ```markdown
 mv ~/docs/dphe-examples-20210827 ~/docs/dphe-examples
 ```
 
 # Build DeepPhe
 
-1. Go to the DeepPhe folder and change to the DeepPhe-Release-xn0.4.1/scripts/unix folder
+1. Go to the DeepPhe folder and change to the DeepPhe-Release-xn0.4.1/scripts/unix folder:
 ```markdown
 cd /opt/DeepPhe-Release-xn0.4.1/scripts/unix
 ```
@@ -129,7 +130,7 @@ sudo chmod u+x *
 
 1.  Make sure you are still in the /opt/DeepPhe-Release-xn0.4.1/scripts/unix directory.
 
-2. Determine the installation directory of Java 1.8
+2. Determine the installation directory of Java 1.8:
 ```markdown
 sudo update-alternatives --config java
 ```
@@ -144,7 +145,7 @@ For Example:
 
 4. Recall your NEO4J_HOME from the "Install Neo4j" section.
 
-5. Create a file named installer.conf that specifies your NEO4J_HOME and JAVA_HOME location by running the following command, replacing path_to_neo4j_home and path_to_java_home with their respective locations.  
+5. Create a file named installer.conf that specifies your NEO4J_HOME and JAVA_HOME location by running the following command, replacing path_to_neo4j_home and path_to_java_home with their respective locations:  
 printf 'NEO4J_HOME=path_to_neo4j_home\nJAVA_HOME=path_to_java_home\n' > installer.conf
 
 Example:
@@ -161,7 +162,7 @@ JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64
 
 # Copy DeepPhe Neo4j Plugin and Database to Neo4j directory. 
 
-1. In the scripts directory, run reset-db.sh
+1. In the scripts directory, run reset-db.sh:
 
 ```markup
 cd /opt/DeepPhe-Release-xn0.4.1/scripts
@@ -170,7 +171,7 @@ cd /opt/DeepPhe-Release-xn0.4.1/scripts
 
 # Run DeepPhe for the first time
 
-1. Run DeepPhe, passing the example reports as the only paramters
+1. Run DeepPhe, passing the example reports as the only paramters:
 ```markdown
 cd /opt/DeepPhe-Release-xn0.4.1/scripts
 ./run.sh ~docs/dphe-examples/reports
