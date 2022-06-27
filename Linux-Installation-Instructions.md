@@ -171,6 +171,23 @@ cd /opt/DeepPhe-Release-xn0.4.1/scripts
 ./reset-db.sh
 ```
 
+The reset-db script copies the DeepPhe Neo4j Plugin and DeepPhe database into the proper directories. 
+
+The output should look as follows:
+```
+Copying a clean database from
+	../../dphe-onto-db/src/main/resources/graph/neo4j/ontology.db
+   to
+	/opt/neo4j-community-3.5.12/data/databases
+  Success!
+
+Copying dphe-neo4j-plugin from
+	../../dphe-neo4j-plugin/target/deepphe-neo4j-plugin-0.4.0.jar
+   to
+	/opt/neo4j-community-3.5.12/plugins
+  Success!
+``` 
+
 # Run DeepPhe for the first time
 
 1. Run DeepPhe, passing the example reports as the only paramters:
