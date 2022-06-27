@@ -34,7 +34,9 @@ sudo apt-get update
 sudo apt-get install maven
 ```
 
-2. Check to see that Maven is using Java 1.8:
+2. Close your exiting terminal window and open a new one.
+
+3. Check to see that Maven is using Java 1.8:
 ```markdown
 mvn -v
 ```
