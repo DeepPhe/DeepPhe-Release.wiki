@@ -32,7 +32,7 @@ cd /opt/neo4j-community-3.5.12/bin
 ./neo4j-admin set-initial-password neo4jpass
 ```
 
-Download the DeepPhe-Release
+# Download the DeepPhe-Release
 
 1. Download the latest release source code: 
 ```markdown
@@ -47,7 +47,7 @@ tar xvf xn0.4.1.tar.gz -C /opt
 3. 
 
 
-Run DeepPhe on Example Files
+# Prepare DeepPhe Example Files
 
 1. Download Example Files
 ```markdown
@@ -66,3 +66,12 @@ tar xvf v20210827.tar.gz -C docs
 ```markdown
 mv ~/docs/dphe-examples-20210827 ~/docs/dphe-examples
 ```
+
+Run DeepPhe for the first time
+
+1. In the DeepPhe scrips folder, create a file named installer.conf that specifies your NEO4J_HOME location
+```markdown
+cd /opt/DeepPhe-Release-xn0.4.1/scripts
+printf 'NEO4J_HOME=/opt/neo4j-community-3.5.12\n\n' > installer.conf
+```
+
