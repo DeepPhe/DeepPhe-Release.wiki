@@ -8,7 +8,7 @@ Open the Pages section (above) to view all pages by title.
 
 **Installation**  
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
-&nbsp;&nbsp; [**Mac**](Mac-Linux-Installation-Instructions)\
+&nbsp;&nbsp; [**Mac**](Mac-Installation-Instructions)\
 &nbsp;&nbsp; [**Linux**](Linux-Installation-Instructions)
 
 
