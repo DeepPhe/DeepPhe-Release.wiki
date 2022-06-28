@@ -154,7 +154,7 @@ printf 'NEO4J_HOME=path_to_neo4j_home\nJAVA_HOME=path_to_java_home\n' > installe
 
 Example:
 ```markdown
-cd /opt/DeepPhe-Release-xn0.4.1/scripts
+cd /opt/DeepPhe-Release-xn0.4.1/scripts/unix
 printf 'NEO4J_HOME=/opt/neo4j-community-3.5.12\nJAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64\n' > installer.conf
 ```
  
@@ -166,10 +166,10 @@ JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64
 
 # Copy DeepPhe Neo4j plugin and database to the Neo4j directory 
 
-1. In the scripts directory, run reset-db.sh:
+1. In the scripts/unix directory, run reset-db.sh:
 
 ```markup
-cd /opt/DeepPhe-Release-xn0.4.1/scripts
+cd /opt/DeepPhe-Release-xn0.4.1/scripts/unix
 ./reset-db.sh
 ```
 
@@ -194,6 +194,6 @@ Copying dphe-neo4j-plugin from
 
 1. Run DeepPhe, passing the example reports as the only paramters:
 ```markdown
-cd /opt/DeepPhe-Release-xn0.4.1/scripts
+cd /opt/DeepPhe-Release-xn0.4.1/scripts/unix
 ./run.sh ~docs/dphe-examples/reports
 ```
