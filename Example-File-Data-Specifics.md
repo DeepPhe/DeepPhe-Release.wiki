@@ -2,6 +2,7 @@
 
 Dominant Cancer for all fake patients is Breast Cancer
 
+Distribution of note types across the corpus
 |Patient ID | Clinical Notes (NOTE) | Radiology Report (RAD) | Surgical Pathology (SP) | Total Notes |
 | ------------- | ----- | ---- | --- | ----- |
 |<center>fake_patient_1</center>|<center>5</center>|<center>1</center>| <center>4</center> | <center><b>10</b></center> |   

@@ -1,21 +1,14 @@
-### DeepPhe input files
+### DeepPhe Input Files
 
 DeepPhe can only process plain text files.  It does not handle files with embedded note text, markup tags or binary formats (word, pdf).
 
-### DeepPhe input file directories
+### DeepPhe Input File Directories
 
 DeepPhe associates notes with patients based upon directory structure.  Create a single directory to contain a collection of patients.  Within that directory create a directory per patient.  Place all notes associated with a patient in that patient's directory.
 
-#### Example
+#### Example of a Notes Directory Structure
 
-breast_cancer_corpus/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient01_05_01_2019_RAD.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; patient02/<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hospitalA_visit4_NOTE.txt<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; procedureXX_DS.txt<br>
-
+<img src="images/Preparing_input_files/example_list_structure.png" width="500"/>
 
 
 ### DeepPhe Input File Names
@@ -36,13 +29,8 @@ Radiology Reports:
 
 ## Examples
 
-<img src="images/Preparing_input_files/example_file_names.png"/>
+<img src="images/Preparing_input_files/example_file_names_list.png" width="500"/>
 
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc1_RAD.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc2_SP.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc3_NOTE.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc4_DS.txt\
-&nbsp;&nbsp;&nbsp;&nbsp; fake_patient1_doc9_PATH.txt 
 
 ### Explanation of the origin of the abbreviations used
 - PGN - Progress Note

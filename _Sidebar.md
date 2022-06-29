@@ -1,36 +1,40 @@
 Open the Pages section (above) to view all pages by title.
 
-[**Introduction**](Introduction)
+[**Mission**](Mission-Statement)
 
-[**Wiki Conventions**](Wiki-Style)
+
 
 [**System Requirements**](NotYet)
 
 **Installation**  
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
-&nbsp;&nbsp; [**Mac\/Linux**](Mac-Linux-Installation-Instructions)
+&nbsp;&nbsp; [**Mac**](Mac-Installation-Instructions)\
+&nbsp;&nbsp; [**Linux**](Linux-Installation-Instructions)
 
 
-**Tutorials**\
+**Quickstart** \
 &nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
 &nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac-Linux)
-
 
 **Using DeepPhe-XN With Your Own Files** \
 &nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)\
 &nbsp;&nbsp; [**Configuring Pipeline Runner GUI**](Pipeline-Runner-GUI-Configuration)
 
+<!-- we want HTML/Web browser section, CSV section, JSON section, "specifics" for analysis/testing/verification -->
 
-**Advanced Topics**\
+**Example Files Description**\
 &nbsp;&nbsp; [**Using DeepPhe-XN Visualizer**](DeepPhe-XN-Viz)\
-&nbsp;&nbsp; [**Section Types**](NotYet)   
 &nbsp;&nbsp; [**Additional Output File Types**](Additional-Output-Files)   
-&nbsp;&nbsp; [**Pipeline Details**](NotYet)\
 &nbsp;&nbsp; [**Example File Data Specifics**](Example-File-Data-Specifics)
+
+<!-- document summarization, patient summarization -->
+**About the DeepPhe Pipeline**\
+&nbsp;&nbsp; [**Pipeline Description**](NotYet)
 
 **[Licensing](../blob/master/README.md#licensing)**  
 [**Funding**](Funding)   
 **[Contact / Help](Contact---Help)**
 
+[**Wiki Conventions**](Wiki-Style)
 
 

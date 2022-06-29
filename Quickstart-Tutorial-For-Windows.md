@@ -39,13 +39,15 @@ Welcome to the DeepPhe Pipeline Runner GUI
 
 Before we run, we first need to configure the GUI to process the example patient reports.  Set the parameters as follows:
 
-* <code>InputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocs
-* <code>OutputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
+* <code>InputDirectory:</code> \Users\yourHomeDirectory\DeepPheDocs
+* <code>OutputDirectory:</code> \Users\yourHomeDirectory\DeepPheDocsOutput (directory must exist on filesystem)
 * <code>StartNeo4j:</code> (leave blank)
 * <code>StopNeo4j:</code> (leave blank)
 * <code>Neo4jUri:</code> bolt://127.0.0.1:7687
 * <code>Neo4jUser:</code> neo4j
 * <code>Neo4jPass:</code> neo4jpass
+
+### Make sure to press 'ENTER' after every field input
 
 ## Process Patient Reports
 
@@ -53,7 +55,6 @@ We are all set and ready to run.  To run the DeepPhe Phenotype Summarization Pip
 
 DeepPhe will run all documents through the phenotype summarization pipeline and display a "COMPLETE" message when it's finished.
 
-<img src="images/Windows_Quickstart/win_quick_finished.png" width="1000"/>
 
 
 ## View Results in the DeepPhe Visualizer

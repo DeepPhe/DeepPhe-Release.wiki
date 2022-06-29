@@ -1,4 +1,4 @@
-## Introduction
+## Mission Statement
 
 &nbsp;&nbsp; The complexities of cancer care create significant challenges for the extraction of information for
 retrospective research. As patients progress through diagnosis to treatment and subsequent monitoring, multiple
