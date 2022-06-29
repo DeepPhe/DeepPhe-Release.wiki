@@ -83,15 +83,15 @@ cd /opt/neo4j-community-3.5.12/bin
 
 1. Download the latest DeepPhe release source code: 
 ```markdown
-wget https://github.com/DeepPhe/DeepPhe-Release/archive/refs/tags/xn0.[dphe_version].tar.gz
+wget https://github.com/DeepPhe/DeepPhe-Release/archive/refs/tags/xn0.5.3.tar.gz
 ```
 
 2.  Extract to a directory (e.g., /opt):
 ```markdown
-tar xvf xn0.[dphe_version].tar.gz -C /opt
+tar xvf xn0.5.3.tar.gz -C /opt
 ```
 
-3. This will create a directory called DeepPhe-Release-xn0.[dphe_version] in whichever directory you specified.
+3. This will create a directory called DeepPhe-Release-xn0.5.3 in whichever directory you specified.
 
 # Prepare the DeepPhe example files
 
@@ -115,9 +115,9 @@ mv ~/docs/dphe-examples-20210827 ~/docs/dphe-examples
 
 # Build DeepPhe
 
-1. Go to the DeepPhe folder and change to the DeepPhe-Release-xn0.[dphe_version]/scripts/unix folder:
+1. Go to the DeepPhe folder and change to the DeepPhe-Release-xn0.5.3/scripts/unix folder:
 ```markdown
-cd /opt/DeepPhe-Release-xn0.[dphe_version]/scripts/unix
+cd /opt/DeepPhe-Release-xn0.5.3/scripts/unix
 ```
 
 2. Make the scripts in that folder executable:
@@ -132,7 +132,7 @@ sudo chmod u+x *
 
 # Create the installer.conf file where we will set NEO4J_HOME and JAVA_HOME
 
-1.  Make sure you are still in the /opt/DeepPhe-Release-xn0.[dphe_version]/scripts/unix directory.
+1.  Make sure you are still in the /opt/DeepPhe-Release-xn0.5.3/scripts/unix directory.
 
 2. Determine the installation directory of Java 1.8:
 ```markdown
@@ -153,7 +153,7 @@ For Example:
 
 Example:
 ```markdown
-cd /opt/DeepPhe-Release-xn0.[dphe_version]/scripts/unix
+cd /opt/DeepPhe-Release-xn0.5.3/scripts/unix
 printf 'NEO4J_HOME=/opt/neo4j-community-3.5.12\nJAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64\n' > installer.conf
 ```
  
@@ -168,7 +168,7 @@ JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64
 1. In the scripts/unix directory, run reset-db.sh:
 
 ```markup
-cd /opt/DeepPhe-Release-xn0.[dphe_version]/scripts/unix
+cd /opt/DeepPhe-Release-xn0.5.3/scripts/unix
 ./reset-db.sh
 ```
 
@@ -193,7 +193,6 @@ Copying dphe-neo4j-plugin from
 
 1. Run DeepPhe, passing the example reports as the only paramters:
 ```markdown
-cd /opt/DeepPhe-Release-xn0.[dphe_version]/scripts/unix
+cd /opt/DeepPhe-Release-xn0.5.3/scripts/unix
 ./run.sh ~docs/dphe-examples/reports
 ```
-[dphe_version]: 5.3
