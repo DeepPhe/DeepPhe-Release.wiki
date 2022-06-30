@@ -18,4 +18,3 @@ The Patient Summarization step performs the following main tasks:
 * Collation of Neoplasm Concepts into one or more Tumor Containers
 * Cancer and Tumor Connection
 * Cancer and Tumor Attribute Assignment
-* 
