@@ -3,9 +3,6 @@ Open the Pages section (above) to view all pages by title.
 [**Mission**](Mission-Statement)
 
 
-
-[**System Requirements**](NotYet)
-
 **Installation**  
 &nbsp;&nbsp; [**Windows**](Windows-Installation-Instructions)  
 &nbsp;&nbsp; [**Mac**](Mac-Installation-Instructions)\
