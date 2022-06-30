@@ -29,7 +29,7 @@ Open the Pages section (above) to view all pages by title.
 
 <!-- document summarization, patient summarization -->
 **About the DeepPhe Pipeline**\
-&nbsp;&nbsp; [**Pipeline Description**](NotYet)
+&nbsp;&nbsp; [**Pipeline Description**](Pipeline-Description)
 
 **[Licensing](../blob/master/README.md#licensing)**  
 [**Funding**](Funding)   
