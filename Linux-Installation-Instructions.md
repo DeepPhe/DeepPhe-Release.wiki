@@ -165,6 +165,9 @@ JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.322.b06-1.el7_9.x86_64
 
 # Copy DeepPhe Neo4j plugin and database to the Neo4j directory 
 
+Note: When you run the reset-db.sh script the neo4j server must be stopped.  
+Neo4j will not recognize new procedures in the plugin if the plugin is copied while neo4j is running.
+
 1. In the scripts/unix directory, run reset-db.sh:
 
 ```markup
