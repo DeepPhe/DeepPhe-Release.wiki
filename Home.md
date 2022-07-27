@@ -4,7 +4,7 @@
 We suggest you start with the [introduction](Introduction) to the DeepPhe-XN system.
 
 ## Installing DeepPhe-XN
-If you are ready to move on, you can start looking into the [Mac Installation](Mac Installation Instructions) or [Windows Installation](Windows-Installation-Instructions) depending on the system you're running.
+If you are ready to move on, you can start looking into the [Mac Installation](Mac-Installation-Instructions) or [Windows Installation](Windows-Installation-Instructions) depending on the system you're running.
 
 ## After Installation
 Once you have the correct installation installed you should be ready to try some example files. We have a step-by-step guides you can follow to help you through the process. [Mac Quickstart Tutorial](Quickstart-Tutorial-for-Mac-Linux) or [Windows Quickstart Tutorial](Quickstart-Tutorial-For-Windows).
