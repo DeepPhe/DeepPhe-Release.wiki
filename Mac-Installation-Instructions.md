@@ -22,17 +22,26 @@ If you'd like to use an installer, simply download and install this package: htt
 
 2. Run the installer.
 
-3. Once the installer runs, follow the on screen prompts. You will be prompted to choose an installation directory for DeepPhe.
+<img src="images/Mac_installation/pt1.png" width="500"/>
 
-4. <code>DeepPheDocs</code> is a folder that will contain an input folder and an output folder. <code>DeepPheDocs</code> will be automatically placed on your desktop for ease of access, you can change the destination of this folder to a different location after installation if you wish.
+3. Before the installer runs. You will be prompted to choose an installation directory for DeepPhe.
 
-<img src="images/Mac_installation/mac_installer_directory.png" width="500"/>
+<img src="images/Mac_installation/pt2.png" width="500"/>
+
+4. Once the installer is done running you will be met with this page. 
+
+<img src="images/Mac_installation/pt4.png" width="500"/>
+
 
 # Verify Your installation
 
-Once the installer completes, you should see the DeepPhe folder in your Applications Directory (or wherever you chose to install it).  The contents of the installation folder should look as follows:
+1. Look for the DeepPhe Folder in your Applications to confirm that the download was successful.
 
-<img src="images/Mac_installation/mac_installer_verify_installation.png" width="500"/>
+<img src="images/Mac_installation/pt5.png" width="500"/>
+
+2. Inside the DeepPhe folder you should see the following.
+
+<img src="images/Mac_installation/pt6.png" width="500"/>
 
 After installation you can checkout our [Quickstart Guide](Quickstart-Tutorial-For-Mac-Linux) to help you get used to the interface! 
 
