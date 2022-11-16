@@ -29,14 +29,19 @@ Finally, you will be asked if you'd like to allow DeepPhe to make changes to you
 
 Once the installer runs and you've bypassed the warnings, follow the on screen prompts.  You will be prompted to choose an installation directory for DeepPhe.
 
-<img src="images/Windows_installation/windows_installer_directory.png" width="500"/>
+<img src="images/Windows_installation/pt2.png" width="500"/>
 
 
 # Verify Your installation
 
-Once the installer completes, you should see the DeepPhe folder in your Applications Directory (or wherever you chose to install it).  The contents of the installation folder should look as follows:
+Once the installer completes, you should see the DeepPhe folder in your Applications Directory (or wherever you chose to install it). 
 
-<img src="images/Windows_installation/windows_installer_verify_installation.png" width="500"/>
+<img src="images/Windows_installation/pt4.png" width="500"/>
+
+The contents of the installation folder should look as follows:
+
+<img src="images/Windows_installation/pt5.png" width="500"/>
+
 
 After installation you can checkout our [Quickstart Guide](Quickstart-Tutorial-For-Windows) to help you get used to the interface! 
 
