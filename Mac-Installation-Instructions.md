@@ -18,7 +18,7 @@ If you'd like to use an installer, simply download and install this package: htt
 
 # Required: Run the DeepPhe Installer
 
-1. Download the DeepPhe Installer from this URL: [DeepPhe.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe.dmg)
+1. Download the DeepPhe Installer from this URL: [DeepPhe.dmg](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe_osx_installer.dmg)
 
 2. Run the installer.
 
