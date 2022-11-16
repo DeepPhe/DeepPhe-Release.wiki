@@ -9,7 +9,7 @@ To install **64-bit** Node.js, please download and run the following installer: 
 
 # Run the DeepPhe Installer
 
-1. Download the DeepPhe Installer from this URL: [DeepPhe_windows.exe](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe_windows.exe)
+1. Download the DeepPhe Installer from this URL: [DeepPhe_windows.exe](https://github.com/DeepPhe/DeepPhe-Dist/releases/download/main/DeepPhe_windows_installer.exe)
 
 2. Run the file that you just downloaded: DeepPhe_windows.exe 
 
