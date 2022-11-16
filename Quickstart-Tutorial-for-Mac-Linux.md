@@ -1,4 +1,4 @@
-Before beginning this tutorial, please install DeepPhe for [Mac-Linux](Mac-Linux-Installation-Instructions).
+Before beginning this tutorial, please install DeepPhe for [Mac](Mac-Installation-Instructions).
 
 # Overview
 
