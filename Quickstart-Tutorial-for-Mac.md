@@ -13,7 +13,7 @@ This tutorial will take you through the following steps:
 
 When you run the DeepPhe Launcher you will be met with this window:
 
-<img src="images/Mac_Quickstart/pt1.png" width="500"/>
+<img src="images/Mac_Quickstart/pt1.png" width="750"/>
 
 The DeepPhe database will automatically be started on launch, so the DeepPhe Pipeline Runner GUI has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
 
@@ -25,7 +25,7 @@ Now that the database is running, we are ready to start the DeepPhe Pipeline Run
 
 Another window should pop up that looks like this:
 
-<img src="images/Mac_Quickstart/pt2.png" width="500"/>
+<img src="images/Mac_Quickstart/pt2.png" width="750"/>
 
 ## Configuring the DeepPhe Pipeline Runner GUI 
 
@@ -55,7 +55,7 @@ The DeepPhe phenotype summarization pipeline will run and display a "COMPLETE" m
 
 The window should also look like this once the summarization is complete:
 
-<img src="images/Mac_Quickstart/pt4.png" width="500"/>
+<img src="images/Mac_Quickstart/pt4.png" width="750"/>
 
 
 
@@ -70,8 +70,8 @@ All we have to do is go back to the DeepPhe Menu and select the middle button la
 
 The DeepPhe Visualizer will automatically open in a browser window.
 
-<img src="images/Mac_Quickstart/pt5.png" width="500"/>
-<img src="images/Mac_Quickstart/pt6.png" width="500"/>
+<img src="images/Mac_Quickstart/pt5.png" width="750"/>
+<img src="images/Mac_Quickstart/pt6.png" width="750"/>
 
 
 ## View Text File Output
