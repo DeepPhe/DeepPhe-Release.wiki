@@ -11,7 +11,7 @@ Open the Pages section (above) to view all pages by title.
 
 **Quickstart** \
 &nbsp;&nbsp; [**Windows Quickstart Tutorial**](Quickstart-Tutorial-For-Windows)\
-&nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac-Linux)
+&nbsp;&nbsp; [**Mac Quickstart Tutorial**](Quickstart-Tutorial-For-Mac)
 
 **Using DeepPhe-XN With Your Own Files** \
 &nbsp;&nbsp; [**Input File Requirements**](Input-File-Requirements)\
