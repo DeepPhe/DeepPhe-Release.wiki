@@ -66,7 +66,7 @@ With the patient reports processed by the DeepPhe phenotype summarization pipeli
 
 All we have to do is go back to the DeepPhe Menu and select the middle button labeled "DeepPhe Visualization Tool"
 
-<img src="images/Mac_Quickstart/pt1.png" width="500"/>
+<img src="images/Mac_Quickstart/pt1.png" width="750"/>
 
 The DeepPhe Visualizer will automatically open in a browser window.
 
