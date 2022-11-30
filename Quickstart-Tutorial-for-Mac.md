@@ -3,33 +3,33 @@ Before beginning this tutorial, please install DeepPhe for [Mac](Mac-Installatio
 # Overview
 
 This tutorial will take you through the following steps:
-1. Starting the DeepPhe Database
-2. Starting the DeepPhe Pipeline Runner GUI
-3. Configuring the DeepPhe Pipeline Runner GUI to process the provided example fictitious patient reports
+1. Starting the DeepPhe Desktop
+2. Starting the DeepPhe Phenotype Summarizer
+3. Configuring the DeepPhe Phenotype Summarizer to process the provided example fictitious patient reports
 4. Processing the fictitious patient reports and saving the results to the DeepPhe Database, and to various output files
 5. Viewing the results in the DeepPhe Visualizer
 
-## Starting the DeepPhe Launcher Menu
+## Starting the DeepPhe Desktop
 
-When you run the DeepPhe Launcher you will be met with this window:
+When you run DeepPhe Desktop you will be met with this window:
 
 <img src="images/Mac_Quickstart/pt1.png" width="750"/>
 
-The DeepPhe database will automatically be started on launch, so the DeepPhe Pipeline Runner GUI has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
+The DeepPhe database will automatically be started on launch, so the DeepPhe Phenotype Summarizer has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
 
 DeepPhe uses a Neo4j Database to store results. 
 
-## Starting the DeepPhe Pipeline Runner GUI
+## Starting the DeepPhe Phenotype Summarizer
 
-Now that the database is running, we are ready to start the DeepPhe Pipeline Runner GUI.  We start the DeepPhe Pipeline Runner GUI by clicking on the leftmost button on the menu screen labled "Patient Phenotype Summarizer".
+Now that the database is running, we are ready to start the DeepPhe Phenotype Summarizer.  We start the DeepPhe Phenotype Summarizer by clicking on the leftmost button on the menu screen labled "Patient Phenotype Summarizer".
 
 Another window should pop up that looks like this:
 
 <img src="images/Mac_Quickstart/pt2.png" width="750"/>
 
-## Configuring the DeepPhe Pipeline Runner GUI 
+## Configuring the DeepPhe Phenotype Summarizer
 
-Welcome to the DeepPhe Pipeline Runner GUI
+Welcome to the DeepPhe Phenotype Summarizer
 
 Before we run, we should take note of the configurations of the Pipeline Runner. Once you first launch the application 
 the parameters are all set to run an example dataset. If you choose to customize the parameters, please take a look at 
