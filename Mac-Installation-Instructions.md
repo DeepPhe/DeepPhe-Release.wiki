@@ -25,5 +25,5 @@ Run the DeepPhe Installer
 
 <img src="images/Mac_installation/pt6.png" width="500"/>
 
-After installation, you can read the [Quickstart Guide](Quickstart-Tutorial-For-Mac-Linux) for instructions on how to use DeepPhe.
+After installation, we suggested that users read the [Quickstart Guide](Quickstart-Tutorial-For-Mac-Linux) for instructions on how to use DeepPhe.
 
