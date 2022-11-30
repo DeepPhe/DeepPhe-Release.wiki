@@ -34,6 +34,6 @@ The contents of the installation folder should look as follows:
 <img src="images/Windows_installation/pt5.png" width="500"/>
 
 
-After installation you can checkout our [Quickstart Guide](Quickstart-Tutorial-For-Windows) to help you get used to the interface! 
+After installation, we suggest that user read the [Quickstart Guide](Quickstart-Tutorial-For-Windows) for instructions on how to use DeepPhe.
 
 
