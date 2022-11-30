@@ -1,79 +1,71 @@
-Before beginning this tutorial, please install DeepPhe for [Windows](Windows-Installation-Instructions).
+Before beginning this tutorial, please install DeepPhe for [Mac](Mac-Installation-Instructions).
 
 # Overview
 
 This tutorial will take you through the following steps:
-1. Starting the DeepPhe Database
-2. Starting the DeepPhe Pipeline Runner GUI
-3. Configuring the DeepPhe Pipeline Runner GUI to process the provided example fictitious patient reports
-4. Processing the fictitious patient reports and saving the results to the DeepPhe Database, and to various output files
+1. Starting the DeepPhe Desktop
+2. Starting the DeepPhe Phenotype Summarizer
+3. Configuring the DeepPhe Phenotype Summarizer to process example reports
+4. Processing the fictitious patient reports and saving the results to the DeepPhe database, and to various output files
 5. Viewing the results in the DeepPhe Visualizer
 
-## Starting the DeepPhe Database
+## Starting the DeepPhe Desktop
 
-The first thing we will need to do is start the DeepPhe database so the DeepPhe GUI has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
+When you run DeepPhe Desktop you will be met with this window:
 
-DeepPhe uses a Neo4j Database to store results.  To start the DeepPhe database, go to your DeepPhe installation directory ("DeepPhe" in your Applications folder by default), and click the start-neo4j.command.  
+<img src="images/Windows_Quickstart/pt1.png" width="750"/>
 
-<img src="images/Windows_Quickstart/win_quick_step1.png" width="500"/>
+The DeepPhe database will automatically be started on launch, so the DeepPhe Phenotype Summarizer has a place to store results, and those results can be viewed in the DeepPhe Visualizer.
 
-Once the DeepPhe Database is running you will see a terminal that looks as follows.
+DeepPhe uses a Neo4j Database to store results. 
 
-<img src="images/Windows_Quickstart/win_quick_step_2.png" width="500"/>
+## Starting the DeepPhe Phenotype Summarizer
 
-Those familiar with databases can monitor this window for debug messages written by DeepPhe.  Most users can happily ignore this window, but it *must* remain open while using the DeepPhe Pipeline Runner GUI or the DeepPhe Visualizer.
+Now that the database is running, we are ready to start the DeepPhe Phenotype Summarizer.  We start the DeepPhe Phenotype Summarizer by clicking on the leftmost button on the menu screen labeled "Patient Phenotype Summarizer".
 
-## Starting the DeepPhe Pipeline Runner GUI
+Another window will pop up that looks like this:
 
-Now that the database is running, we are ready to start the DeepPhe Pipeline Runner GUI.  
+<img src="images/Windows_Quickstart/pt2.png" width="750"/>
 
-Open your Start Menu and click on the DeepPheGUI shortcut. 
+## Configuring the DeepPhe Phenotype Summarizer
 
-<img src="images/Windows_Quickstart/win_quick_start_GUI.png" width="500"/>
+Welcome to the DeepPhe Phenotype Summarizer
 
-## Configuring the DeepPhe Pipeline Runner GUI 
+Before we run, we should take note of the configurations of the Pipeline Runner. Once you first launch the application 
+the parameters are all set to run an example dataset. If you choose to customize the parameters, please take a look at 
+the available parameters you can change below.
 
-Welcome to the DeepPhe Pipeline Runner GUI
-
-<img src="images/Preparing_input_files/Config_Params.png" width="1000"/>
-
-Before we run, we first need to configure the GUI to process the example patient reports.  Set the parameters as follows:
-
-* <code>InputDirectory:</code> \Users\yourHomeDirectory\DeepPheDocs
-* <code>OutputDirectory:</code> \Users\yourHomeDirectory\DeepPheDocsOutput (directory must exist on filesystem)
+#### DEFAULT PARAMETER VALUES
+* <code>InputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocs
+* <code>OutputDirectory:</code> /Users/yourHomeDirectory/DeepPheDocsOutput (directory must exist on filesystem)
 * <code>StartNeo4j:</code> (leave blank)
 * <code>StopNeo4j:</code> (leave blank)
 * <code>Neo4jUri:</code> bolt://127.0.0.1:7687
 * <code>Neo4jUser:</code> neo4j
 * <code>Neo4jPass:</code> neo4jpass
 
-### Make sure to press 'ENTER' after every field input
 
 ## Process Patient Reports
 
-We are all set and ready to run.  To run the DeepPhe Phenotype Summarization Pipeline, click the green button at the top of the screen that looks like a person on a run.
+We are all set and ready to run.  To run the DeepPhe phenotype summarization pipeline, click the green button at the top of the screen that looks like a person on a run.
 
-DeepPhe will run all documents through the phenotype summarization pipeline and display a "COMPLETE" message when it's finished.
+The DeepPhe phenotype summarization pipeline will run and display a "COMPLETE" message when it's finished.
 
+<img src="images/Windows_Quickstart/pt3.png" width="500"/>
 
+The window should also look like this once the summarization is complete:
+
+<img src="images/Windows_Quickstart/pt4.png" width="750"/>
 
 ## View Results in the DeepPhe Visualizer
 
 With the patient reports processed by the DeepPhe phenotype summarization pipeline, we can now view the results written to the database in the DeepPhe Visualizer.
 
+All we have to do is go back to the DeepPhe Menu and select the middle button labeled "DeepPhe Visualization Tool".
 
-Open your start menu and then click the Start Visualizer shortcut:
-
-<img src="images/Windows_Quickstart/win_quick_start_viz.png" width="500"/>
-
-This script will start Node.js, install some required packages...
-
-<img src="images/Windows_Quickstart/win_quick_terminal_view_viz.png" width="500"/>
+<img src="images/Windows_Quickstart/pt1.png" width="750"/>
 
 The DeepPhe Visualizer will automatically open in a browser window.
 
-<img src="images/Windows_Quickstart/win_quick_viz_complete.png" width="1000"/>
-
-## View Text File Output
-
-Coming soon.
+<img src="images/Windows_Quickstart/pt5.png" width="750"/>
+<img src="images/Windows_Quickstart/pt6.png" width="750"/>
