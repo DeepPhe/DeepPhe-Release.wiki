@@ -1,4 +1,4 @@
-Before beginning this tutorial, please install DeepPhe for [Mac](Mac-Installation-Instructions).
+Before beginning this tutorial, please install DeepPhe for [Windows](Windows-Installation-Instructions).
 
 # Overview
 
