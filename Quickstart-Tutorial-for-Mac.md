@@ -5,8 +5,8 @@ Before beginning this tutorial, please install DeepPhe for [Mac](Mac-Installatio
 This tutorial will take you through the following steps:
 1. Starting the DeepPhe Desktop
 2. Starting the DeepPhe Phenotype Summarizer
-3. Configuring the DeepPhe Phenotype Summarizer to process the provided example fictitious patient reports
-4. Processing the fictitious patient reports and saving the results to the DeepPhe Database, and to various output files
+3. Configuring the DeepPhe Phenotype Summarizer to process example reports
+4. Processing the fictitious patient reports and saving the results to the DeepPhe database, and to various output files
 5. Viewing the results in the DeepPhe Visualizer
 
 ## Starting the DeepPhe Desktop
@@ -21,9 +21,9 @@ DeepPhe uses a Neo4j Database to store results.
 
 ## Starting the DeepPhe Phenotype Summarizer
 
-Now that the database is running, we are ready to start the DeepPhe Phenotype Summarizer.  We start the DeepPhe Phenotype Summarizer by clicking on the leftmost button on the menu screen labled "Patient Phenotype Summarizer".
+Now that the database is running, we are ready to start the DeepPhe Phenotype Summarizer.  We start the DeepPhe Phenotype Summarizer by clicking on the leftmost button on the menu screen labeled "Patient Phenotype Summarizer".
 
-Another window should pop up that looks like this:
+Another window will pop up that looks like this:
 
 <img src="images/Mac_Quickstart/pt2.png" width="750"/>
 
@@ -57,14 +57,11 @@ The window should also look like this once the summarization is complete:
 
 <img src="images/Mac_Quickstart/pt4.png" width="750"/>
 
-
-
-
 ## View Results in the DeepPhe Visualizer
 
 With the patient reports processed by the DeepPhe phenotype summarization pipeline, we can now view the results written to the database in the DeepPhe Visualizer.
 
-All we have to do is go back to the DeepPhe Menu and select the middle button labeled "DeepPhe Visualization Tool"
+All we have to do is go back to the DeepPhe Menu and select the middle button labeled "DeepPhe Visualization Tool".
 
 <img src="images/Mac_Quickstart/pt1.png" width="750"/>
 
@@ -73,8 +70,4 @@ The DeepPhe Visualizer will automatically open in a browser window.
 <img src="images/Mac_Quickstart/pt5.png" width="750"/>
 <img src="images/Mac_Quickstart/pt6.png" width="750"/>
 
-
-## View Text File Output
-
-Coming soon.
 
