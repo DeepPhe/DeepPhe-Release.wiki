@@ -48,6 +48,8 @@ Open the Pages section (above) to view all pages by title.
   - [Sectionizer](https://github.com/DeepPhe/DeepPhe-Release/wiki/Sectionizer)
   - [WtfSectionFixer](https://github.com/DeepPhe/DeepPhe-Release/wiki/WtfSectionFixer)
 
+- **temporal**
+  - [DoubledEventRemover](https://github.com/DeepPhe/DeepPhe-Release/wiki/DoubledEventRemover)
 
 </details>
 
