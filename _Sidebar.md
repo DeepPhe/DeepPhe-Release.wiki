@@ -41,6 +41,13 @@ Open the Pages section (above) to view all pages by title.
   - [StageFinder](https://github.com/DeepPhe/DeepPhe-Release/wiki/StageFinder)
   - [TopographyFinder](https://github.com/DeepPhe/DeepPhe-Release/wiki/TopographyFinder)
 
+- **section**
+  - [CrSectionizer](https://github.com/DeepPhe/DeepPhe-Release/wiki/CrSectionizer)
+  - [PittHeaderAnnotator](https://github.com/DeepPhe/DeepPhe-Release/wiki/PittHeaderAnnotator)
+  - [SectionRemover](https://github.com/DeepPhe/DeepPhe-Release/wiki/SectionRemover)
+  - [Sectionizer](https://github.com/DeepPhe/DeepPhe-Release/wiki/Sectionizer)
+  - [WtfSectionFixer](https://github.com/DeepPhe/DeepPhe-Release/wiki/WtfSectionFixer)
+
 
 </details>
 
