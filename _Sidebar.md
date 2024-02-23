@@ -34,12 +34,12 @@ Open the Pages section (above) to view all pages by title.
 
 - **division**
   - [BiomarkerFinderNew](https://github.com/DeepPhe/DeepPhe-Release/wiki/BiomarkerFinderNew)
-  - [GeneFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GeneFinder.java)
-  - [GleasonFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GleasonFinderNew.java)
-  - [GradeFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GradeFinderNew.java)
-  - [HistologyFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/HistologyFinder.java)
-  - [StageFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/StageFinder.java)
-  - [TopographyFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/TopographyFinder.java)
+  - [GeneFinder](https://github.com/DeepPhe/DeepPhe-Release/wiki/GeneFinder)
+  - [GleasonFinderNew](https://github.com/DeepPhe/DeepPhe-Release/wiki/GleasonFinderNew)
+  - [GradeFinderNew](https://github.com/DeepPhe/DeepPhe-Release/wiki/GradeFinderNew)
+  - [HistologyFinder](https://github.com/DeepPhe/DeepPhe-Release/wiki/HistologyFinder)
+  - [StageFinder](https://github.com/DeepPhe/DeepPhe-Release/wiki/StageFinder)
+  - [TopographyFinder](https://github.com/DeepPhe/DeepPhe-Release/wiki/TopographyFinder)
 
 
 </details>
