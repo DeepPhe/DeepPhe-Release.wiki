@@ -33,7 +33,7 @@ Open the Pages section (above) to view all pages by title.
 <summary>Code Modules</summary>
 
 - **division**
-  - [BiomarkerFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/BiomarkerFinderNew.java)
+  - [BiomarkerFinderNew](https://github.com/DeepPhe/DeepPhe-Release/wiki/BiomarkerFinderNew)
   - [GeneFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GeneFinder.java)
   - [GleasonFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GleasonFinderNew.java)
   - [GradeFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GradeFinderNew.java)
