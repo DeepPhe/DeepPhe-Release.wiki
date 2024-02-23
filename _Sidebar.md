@@ -29,6 +29,21 @@ Open the Pages section (above) to view all pages by title.
 **About the DeepPhe Pipeline**\
 &nbsp;&nbsp; [**Pipeline Description**](Pipeline-Description)
 
+<details>
+<summary>Code Modules</summary>
+
+- **division**
+  - [BiomarkerFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/BiomarkerFinderNew.java)
+  - [GeneFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GeneFinder.java)
+  - [GleasonFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GleasonFinderNew.java)
+  - [GradeFinderNew](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/GradeFinderNew.java)
+  - [HistologyFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/HistologyFinder.java)
+  - [StageFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/StageFinder.java)
+  - [TopographyFinder](https://github.com/DeepPhe/dphe-stream/blob/master/src/main/java/org/healthnlp/deepphe/nlp/ae/division/TopographyFinder.java)
+
+
+</details>
+
 **[Licensing](../blob/master/README.md#licensing)**  
 [**Funding**](Funding)   
 **[Contact / Help](Contact---Help)**
