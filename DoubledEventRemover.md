@@ -1,3 +1,3 @@
-| Annotation Type | Parameter name | Parameter description | Example Values | Default | Mandatory |
-| --- | --- | --- | --- | --- | --- |
-| PipeBitInfo | Doubled Event Remover | Removes EventMentions that overlap Symptoms |  |  |  |
+# Removes EventMentions that overlap Symptoms
+Parameter name | Parameter description | Example Values | Default | Mandatory |
+|--- | --- | --- | --- | --- |
