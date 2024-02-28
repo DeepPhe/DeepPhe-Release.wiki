@@ -1,3 +1,3 @@
-| Annotation Type | Parameter name | Parameter description | Example Values | Default | Mandatory |
-| --- | --- | --- | --- | --- | --- |
-| PipeBitInfo | SubjectAdjuster | Adjusts Subject for Annotations. |  |  |  |
+# Adjusts Subject for Annotations.
+Parameter name | Parameter description | Example Values | Default | Mandatory |
+|--- | --- | --- | --- | --- |
