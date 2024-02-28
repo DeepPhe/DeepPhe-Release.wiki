@@ -1,3 +1,3 @@
-| Annotation Type | Parameter name | Parameter description | Example Values | Default | Mandatory |
-| --- | --- | --- | --- | --- | --- |
-| PipeBitInfo | DistinctValueFinder | For deepphe. |  |  |  |
+# For deepphe.
+Parameter name | Parameter description | Example Values | Default | Mandatory |
+|--- | --- | --- | --- | --- |
