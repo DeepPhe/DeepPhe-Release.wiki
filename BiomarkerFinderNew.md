@@ -1,5 +1,3 @@
-# BiomarkerFinder
-
-| Annotation Type | Parameter name | Parameter description | Example Values | Default | Mandatory |
-| --- | --- | --- | --- | --- | --- |
-| PipeBitInfo | BiomarkerFinder | Finds Biomarker values. |  |  |  |
+# Finds Biomarker values.
+Parameter name | Parameter description | Example Values | Default | Mandatory |
+|--- | --- | --- | --- | --- |
