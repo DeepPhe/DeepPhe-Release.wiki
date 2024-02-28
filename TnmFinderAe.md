@@ -1,3 +1,3 @@
-| Annotation Type | Parameter name | Parameter description | Example Values | Default | Mandatory |
-| --- | --- | --- | --- | --- | --- |
-| PipeBitInfo | TnmFinderAe | Finds TNM. |  |  |  |
+# Finds TNM.
+Parameter name | Parameter description | Example Values | Default | Mandatory |
+|--- | --- | --- | --- | --- |
