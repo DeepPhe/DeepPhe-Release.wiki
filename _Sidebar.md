@@ -103,6 +103,7 @@ Open the Pages section (above) to view all pages by title.
   - [RegistryXmlHandler](https://github.com/DeepPhe/DeepPhe-Release/wiki/RegistryXmlHandler)
   - [RegistryXmlReader](https://github.com/DeepPhe/DeepPhe-Release/wiki/RegistryXmlReader)
 
+- [Hl7Reader](https://github.com/DeepPhe/DeepPhe-Release/wiki/Hl7Reader)
 
 </details>
 
