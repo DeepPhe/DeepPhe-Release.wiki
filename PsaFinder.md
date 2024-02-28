@@ -1,3 +1,3 @@
-| Annotation Type | Parameter name | Parameter description | Example Values | Default | Mandatory |
-| --- | --- | --- | --- | --- | --- |
-| PipeBitInfo | PsaFinder | Finds Prostate Specific Antigen values. |  |  |  |
+# Finds Prostate Specific Antigen values.
+Parameter name | Parameter description | Example Values | Default | Mandatory |
+|--- | --- | --- | --- | --- |
