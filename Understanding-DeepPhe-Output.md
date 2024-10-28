@@ -13,13 +13,15 @@ etc...(more later)
 
 JSON
 
-| filename | other |
-| --- | --- |
+| filename | section | description |
+| --- | --- | --- |
+| _PatientID_.json | id | The patient ID |
+|  | name | The patient's name |
+| _PatientID_\_Cancers.json | tumors | A list of tumors (identified by a conceptId) and the tumor's attributes (Location, Topography, Laterality, Behavior, etc.) |
+|  | attributes | A list of the Cancer attributes (Grade, Stage, Treatments, Procedures, etc.)|
 | _PatientID_\_Concepts.json ||
 | _PatientID_NoteID_\_Doc.json ||
-| _PatientID_NoteID_\_Doc.json ||
-| _PatientID_NoteID_\_Doc.json ||
-| _PatientID_NoteID_\_Doc.json ||
+
 
 
 
