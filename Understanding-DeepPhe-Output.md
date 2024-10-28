@@ -10,7 +10,16 @@ etc...(more later)
 
 # File Types
 
-Relations
+
+JSON
+
+| filename | other |
+| --- | --- |
+| _PatientID_\_Concepts.json ||
+| _PatientID_NoteID_\_Doc.json ||
+| _PatientID_NoteID_\_Doc.json ||
+| _PatientID_NoteID_\_Doc.json ||
+| _PatientID_NoteID_\_Doc.json ||
 
 
 
