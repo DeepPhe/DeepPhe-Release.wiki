@@ -10,8 +10,25 @@ etc...(more later)
 
 # File Types
 
+TABLE
+
+The table output file format contains a human readable list of concepts for each report.
+| filename | column | description | 
+| --- | --- | --- |
+| _reportName_\_.table.html | DpheGroup | The group of the mention (e.g., Gene, Neoplasm,Tissue, Body Part) |
+|| Section | The section in which the concept was found. |
+|| Span | The start and ending location of the characters in the report used to identify the concept. (e.g. 40,48).  |
+|| Negated | Whether the term is negated or not. |
+|| Uncertain | Whether the term has modifiers that express uncertainty in the concept. |
+|| Generic | ? |
+|| URI | The ClassURI of the concept (e.g. VIMGene) |
+|| Confidence | The confidence that the system has in correctly identifying the concept. |
+|| Document Text | The document text used to identify the concept (e.g. VIMENTIN). |
+
 
 JSON
+
+The JSON output is a machine-readable set of documents that contains detailed information on the cancers, tumors, and concepts for a patient.  
 
 | filename | section | description |
 | --- | --- | --- |
