@@ -15,12 +15,16 @@ JSON
 
 | filename | section | description |
 | --- | --- | --- |
-| _PatientID_.json | id | The patient ID |
-|  | name | The patient's name |
+| _PatientID_.json | id | The ID number of the patient. |
+|  | name | The name of the patient. |
 | _PatientID_\_Cancers.json | tumors | A list of tumors (identified by a conceptId) and the tumor's attributes (Location, Topography, Laterality, Behavior, etc.) |
 |  | attributes | A list of the Cancer attributes (Grade, Stage, Treatments, Procedures, etc.)|
-| _PatientID_\_Concepts.json ||
-| _PatientID_NoteID_\_Doc.json ||
+|| conceptIds | A list of the concepts for the cancer (e.g. the type of cancer). |
+| _PatientID_\_Concepts.json | concepts| A list of concepts (e.g. Malignant, Lymph, Invasive) for the patient. For each concept found, the mentionID of the concept, dpheGroup (e.g Behavior, Body Part, Clinical Test Result), preferredText, CUI, confidence, and other relevant information are recorded. |
+|| conceptRelations | A list of how two concepts relate to each other, with an associated relation type.  For example: UnifocalLesion (concept 1) hasAssociatedSite (type) RenalVein (concept 2). |
+| _PatientID_NoteID_\_Doc.json | id, name, type, date, episode, text | Summary information for an individual report.  Specifically the id of the report, the name of the report (e.g. pathology), the type (e.g. clinical note), the date, the episode (e.g. Diagnostic), and the full text of the report.|
+|| mentions | A list of all mentions in the report. |
+|| mentionRelations| A list of all mention relations in the report. |
 
 
 
