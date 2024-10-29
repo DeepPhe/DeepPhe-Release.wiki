@@ -10,7 +10,7 @@ etc...(more later)
 
 # File Types
 
-TABLE
+## TABLE
 
 The table output file format contains a human readable list of concepts for each report.
 | filename | column | description | 
@@ -26,7 +26,7 @@ The table output file format contains a human readable list of concepts for each
 || Document Text | The document text used to identify the concept (e.g. VIMENTIN). |
 
 
-JSON
+## JSON
 
 The JSON output is a machine-readable set of documents that contains detailed information on the cancers, tumors, and concepts for a patient.  
 
@@ -42,6 +42,13 @@ The JSON output is a machine-readable set of documents that contains detailed in
 | _PatientID_NoteID_\_Doc.json | id, name, type, date, episode, text | Summary information for an individual report.  Specifically the id of the report, the name of the report (e.g. pathology), the type (e.g. clinical note), the date, the episode (e.g. Diagnostic), and the full text of the report.|
 || mentions | A list of all mentions in the report. |
 || mentionRelations| A list of all mention relations in the report. |
+
+## BSV (Bar Separated Values) 
+
+A BSV file contains summary information for cancer and tumor concepts across the entire cohort.
+
+(Need to talk to Sean to see what each column represents.
+
 
 
 
