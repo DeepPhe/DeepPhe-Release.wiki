@@ -49,6 +49,16 @@ A BSV file contains summary information for cancer and tumor concepts across the
 
 (Need to talk to Sean to see what each column represents.
 
+## REL
+
+The files contain human readable information that list relations between two concepts for each patiennt.
+
+| filename | section | description |
+| --- | --- | --- |
+| _reportName_\_rel_table.html | source | The source concept. |
+|| relation | The relation between the source and the target concept. |
+|| target | The target concept. |
+|| confidence | The confidence the system has in the relation. |
 
 
 
