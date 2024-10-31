@@ -53,7 +53,9 @@ etc...(more later)
 || Test Results ||
 
 
-## TABLE
+## DpheTableWriter
+### Configuration Options
+SubDirectory=TABLE TableType=HTML
 
 The table output file format contains a human readable list of concepts for each report.
 | filename | column | description | 
@@ -69,9 +71,9 @@ The table output file format contains a human readable list of concepts for each
 || Document Text | The document text used to identify the concept (e.g. VIMENTIN). |
 
 
-## JSON
-
-The JSON output is a machine-readable set of documents that contains detailed information on the cancers, tumors, and concepts for a patient.  
+## PatientSummaryXnJsonFileWriter
+### Configuration Options
+SubDirectory=JSON
 
 | filename | section | description |
 | --- | --- | --- |
@@ -86,13 +88,10 @@ The JSON output is a machine-readable set of documents that contains detailed in
 || mentions | A list of all mentions in the report. |
 || mentionRelations| A list of all mention relations in the report. |
 
-## BSV (Bar Separated Values) 
 
-A BSV file contains summary information for cancer and tumor concepts across the entire cohort.
-
-(Need to talk to Sean to see what each column represents.
-
-## REL
+## DpheRelTableWriter
+### Configuration Options
+SubDirectory=REL TableType=HTML
 
 The files contain human readable information that list relations between two concepts for each patiennt.
 
