@@ -119,7 +119,7 @@ The eval writer writes single values for attributes that are use for evaluation 
 
 | filename | section | description |
 | --- | --- | --- |
-| _patientId_\_cancer.csv | Patient_ID | |
+| _?_\_cancer.csv | Patient_ID | |
 || CancerId ||
 || Cancer Class & Confidence ||
 || Topography, major ||
@@ -143,7 +143,7 @@ The eval writer writes single values for attributes that are use for evaluation 
 
 | filename | section | description |
 | --- | --- | --- |
-| _patientId_\_tumor.csv | Patient_ID | |
+| _?_\_tumor.csv | Patient_ID | |
 || CancerId ||
 || Cancer Class & Confidence ||
 || Topography, major ||
