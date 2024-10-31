@@ -9,6 +9,15 @@ Using the .piper configuration file, various output writers can be added to the 
 etc...(more later)
 
 # Writers
+[DpheRelTableWriter](#DpheRelTableWriter)
+
+[DpheTableWriter](#DpheTableWriter)
+
+[EvalWriter](#EvalWriter)
+
+[PatientSummaryXnJsonFileWriter](PatientSummaryXnJsonFileWriter)
+
+[PatientSummaryXnTableWriter](#PatientSummaryXnTableWriter)
 
 ## PatientSummaryXnTableWriter
 
