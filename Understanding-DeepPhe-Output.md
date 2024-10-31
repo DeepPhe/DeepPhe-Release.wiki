@@ -8,7 +8,50 @@ Using the .piper configuration file, various output writers can be added to the 
 
 etc...(more later)
 
-# File Types
+# Writers
+
+## PatientSummaryXnTableWriter
+
+| filename | section | description |
+| --- | --- | --- |
+| _patientId_\_cancer.csv | Patient_ID | |
+|| CancerId ||
+|| Cancer Class & Confidence ||
+|| Topography, major ||
+|| Topography, minor ||
+|| Laterality ||
+|| Lymph Involvement ||
+|| Metastatic Site ||
+|| Histology ||
+|| Grade || 
+|| Stage ||
+|| T Stage ||
+|| N Stage ||
+|| M Stage ||
+|| Course ||
+|| Test Results ||
+|| Treatments ||
+|| Procedures ||
+|| Genes || 
+|| Comorbidities ||
+
+
+| filename | section | description |
+| --- | --- | --- |
+| _patientId_\_tumor.csv | Patient_ID | |
+|| CancerId ||
+|| Cancer Class & Confidence ||
+|| Topography, major ||
+|| Topography, minor ||
+|| Laterality ||
+|| Clockface ||
+|| Quadrant ||
+|| Grade ||
+|| Tissue ||
+|| Behavior ||
+|| Receptor Status ||
+|| Test Results ||
+
 
 ## TABLE
 
@@ -62,6 +105,7 @@ The files contain human readable information that list relations between two con
 
 ## EvalWriter
 
+The eval writer writes single values for attributes that are use for evaluation of the pipeline.
 
 | filename | section | description |
 | --- | --- | --- |
@@ -123,46 +167,5 @@ The files contain human readable information that list relations between two con
 || -treatment ||
 ||  ||
 
-## PatientSummaryXnTableWriter
-
-| filename | section | description |
-| --- | --- | --- |
-| _patientId_\_cancer.csv | Patient_ID | |
-|| CancerId ||
-|| Cancer Class & Confidence ||
-|| Topography, major ||
-|| Topography, minor ||
-|| Laterality ||
-|| Lymph Involvement ||
-|| Metastatic Site ||
-|| Histology ||
-|| Grade || 
-|| Stage ||
-|| T Stage ||
-|| N Stage ||
-|| M Stage ||
-|| Course ||
-|| Test Results ||
-|| Treatments ||
-|| Procedures ||
-|| Genes || 
-|| Comorbidities ||
-
-
-| filename | section | description |
-| --- | --- | --- |
-| _patientId_\_tumor.csv | Patient_ID | |
-|| CancerId ||
-|| Cancer Class & Confidence ||
-|| Topography, major ||
-|| Topography, minor ||
-|| Laterality ||
-|| Clockface ||
-|| Quadrant ||
-|| Grade ||
-|| Tissue ||
-|| Behavior ||
-|| Receptor Status ||
-|| Test Results ||
 
 
