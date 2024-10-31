@@ -65,15 +65,104 @@ The files contain human readable information that list relations between two con
 
 | filename | section | description |
 | --- | --- | --- |
-| _reportName_\cancer.csv | Patient_ID | |
-|| Patient_ID | |
+| _patientId_\_cancer.csv | Patient_ID | |
 || -record_id | |
-|| location |  |
-|| location |  |
-|| location |  |
+|| -topography_major |  |
+|| laterality |  |
+|| grade |  |
+|| stage |  |
+|| t |  |
+|| n |  |
+|| m |  |
+|| -historic |  |
 || location |  |
 
 
+| filename | section | description |
+| --- | --- | --- |
+| _patientId_\_tumor.csv | Patient_ID | |
+|| -record_id ||
+|| location ||
+|| -topography_major ||
+|| -topography_minor ||
+|| clockface ||
+|| quadrant ||
+|| laterality ||
+|| -laterality_code ||
+|| diagnosis ||
+|| histology ||
+|| -histologic_type ||
+|| cancer_type ||
+|| extent ||
+|| -behavior ||
+|| tumor_type ||
+|| -tumor_size ||
+|| -tumor_size_procedure ||
+|| -calcifications ||
+|| ER_ ||
+|| -ER_amount ||
+|| -ER_procedure ||
+|| PR_ ||
+|| -PR_amount ||
+|| -PR_procedure ||
+|| HER2 ||
+|| -HER2_amount ||
+|| -HER2_procedure ||
+|| KI67 ||
+|| BRCA1 ||
+|| BRCA2 ||
+|| ALK ||
+|| EGFR ||
+|| BRAF ||
+|| ROS1 ||
+|| PDL1 ||
+|| MSI ||
+|| KRAS ||
+|| PSA ||
+|| PSA_EL ||
+|| -treatment ||
+||  ||
+
+## PatientSummaryXnTableWriter
+
+| filename | section | description |
+| --- | --- | --- |
+| _patientId_\_cancer.csv | Patient_ID | |
+|| CancerId ||
+|| Cancer Class & Confidence ||
+|| Topography, major ||
+|| Topography, minor ||
+|| Laterality ||
+|| Lymph Involvement ||
+|| Metastatic Site ||
+|| Histology ||
+|| Grade || 
+|| Stage ||
+|| T Stage ||
+|| N Stage ||
+|| M Stage ||
+|| Course ||
+|| Test Results ||
+|| Treatments ||
+|| Procedures ||
+|| Genes || 
+|| Comorbidities ||
 
 
-*Patient_ID|-record_id|location|-topography_major|laterality|-laterality_code|-grade|stage|t|n|m|-historic|
+| filename | section | description |
+| --- | --- | --- |
+| _patientId_\_tumor.csv | Patient_ID | |
+|| CancerId ||
+|| Cancer Class & Confidence ||
+|| Topography, major ||
+|| Topography, minor ||
+|| Laterality ||
+|| Clockface ||
+|| Quadrant ||
+|| Grade ||
+|| Tissue ||
+|| Behavior ||
+|| Receptor Status ||
+|| Test Results ||
+
+
