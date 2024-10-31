@@ -60,6 +60,20 @@ The files contain human readable information that list relations between two con
 || target | The target concept. |
 || confidence | The confidence the system has in the relation. |
 
+## EvalWriter
+
+
+| filename | section | description |
+| --- | --- | --- |
+| _reportName_\cancer.csv | Patient_ID | |
+|| Patient_ID | |
+|| -record_id | |
+|| location |  |
+|| location |  |
+|| location |  |
+|| location |  |
 
 
 
+
+*Patient_ID|-record_id|location|-topography_major|laterality|-laterality_code|-grade|stage|t|n|m|-historic|
