@@ -11,7 +11,7 @@ Once you have the correct installation installed you should be ready to try some
 
 ## Specifying and Interpreting Output
 
-DeepPhe-CR can provide detailed format in multiple formats. Learn how to [specify and interpret outputs](Specifying-and-Interpreting_outputs). 
+DeepPhe-CR can provide detailed format in multiple formats. Learn how to [specify and interpret outputs](Specifying-and-Interpreting-Outputs). 
 
 ## Beyond the basics
 If you are looking for more detailed information beyond installation or a quickstart tutorial, you can take a look through the links available on the right side of the screen.
