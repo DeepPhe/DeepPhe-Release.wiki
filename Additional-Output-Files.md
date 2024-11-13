@@ -1,4 +1,4 @@
-DeepPhe-XN can output files that can be used for it's visualizer,
+DeepPhe-XN can output files that can be used for its visualizer,
 but it can also output files such as .csv files that you can use
 in Excel or Numbers.
 
